@@ -1,3 +1,4 @@
+import classNames from "classnames";
 import type { ReactNode } from "react";
 
 import styles from "./Text.module.scss";
@@ -51,11 +52,13 @@ export const Text = ({
 	children = null,
 	className = "",
 }: TextProps) => {
-	const classNames = [styles.root, typeClassName[type], className]
-		.filter(Boolean)
-		.join(" ");
-
-	return <Component className={classNames}>{children}</Component>;
+	return (
+		<Component
+			className={classNames(styles.root, typeClassName[type], className)}
+		>
+			{children}
+		</Component>
+	);
 };
 
 export default Text;
