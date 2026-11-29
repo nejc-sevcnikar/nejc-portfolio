@@ -2,6 +2,8 @@
 
 Follow these instructions when working in this repository. If a request is unclear or conflicts with these rules, ask the user before making the affected change.
 
+Component conventions for `src/components/` are in `docs/component-conventions.md`.
+
 ## Vault boundary
 
 - “Vault” means the `Portfolio_website` folder that contains the user's second brain.
