@@ -1,8 +1,7 @@
 import classNames from "classnames";
 import type { ReactNode } from "react";
-
 import { Text, type TextType } from "../text/Text";
-import styles from "./TitleAndValue.module.scss";
+import classes from "./TitleAndValue.module.scss";
 
 export interface TitleAndValueProps {
 	title: ReactNode;
@@ -18,25 +17,25 @@ export interface TitleAndValueProps {
 }
 
 export const TitleAndValue = ({
-	title = null,
+	title,
 	titleType = "h3",
-	value = null,
+	value,
 	valueType = "body",
-	className = "",
-	children = null,
-	styles: { titleClass, valueClass } = {},
+	className,
+	children,
+	styles,
 }: TitleAndValueProps) => {
 	return (
-		<section className={classNames(styles.root, className)}>
-			<Text type={titleType} className={classNames(titleClass)}>
+		<section className={classNames(classes?.root, className)}>
+			<Text type={titleType} className={styles?.titleClass}>
 				{title}
 			</Text>
 			{value ? (
-				<Text type={valueType} className={classNames(valueClass)}>
+				<Text type={valueType} className={styles?.valueClass}>
 					{value}
 				</Text>
 			) : null}
-			{children ? children : null}
+			{children}
 		</section>
 	);
 };
