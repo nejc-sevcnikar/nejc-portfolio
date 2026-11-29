@@ -44,11 +44,6 @@ export const ProfileImage = ({
 					className={classes.image}
 					src={src}
 					alt={alt}
-					ref={(node) => {
-						if (node?.complete && node.naturalWidth === 0) {
-							setFailed(true);
-						}
-					}}
 					onError={() => setFailed(true)}
 				/>
 			)}
@@ -56,7 +51,6 @@ export const ProfileImage = ({
 				<TitleAndValue
 					className={classes.badge}
 					title={title}
-					titleType="h3"
 					value={value}
 					valueType="small"
 					styles={{
