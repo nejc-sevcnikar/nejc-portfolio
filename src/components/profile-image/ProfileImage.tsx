@@ -28,12 +28,10 @@ export const ProfileImage = ({
 	return (
 		<div
 			className={classNames(classes.root, className)}
-			style={
-				{
-					"--profile-image-width": `${width}px`,
-					"--profile-image-aspect-ratio": aspectRatio,
-				} as CSSProperties
-			}
+			style={{
+				width: `${width}px`,
+				aspectRatio: aspectRatio,
+			}}
 		>
 			{failed ? (
 				<div className={classes.fallback}>
