@@ -1,0 +1,62 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border: 1px solid;
+  border-radius: 999px;
+  appearance: none;
+  font-family: inherit;
+  font-size: var(--text-tag);
+  font-weight: var(--weight-semibold);
+  line-height: inherit;
+
+  &.natural {
+    background: var(--color-surface-alt);
+    border-color: var(--color-border);
+    color: var(--color-text-body);
+  }
+
+  &.olive {
+    background: var(--color-nav);
+    border-color: var(--color-border-nav);
+    color: var(--color-olive-dark);
+  }
+
+  &.black {
+    background: var(--color-text);
+    border-color: var(--color-text);
+    color: var(--color-text-on-dark);
+  }
+
+  &.empty {
+    background: transparent;
+    border-color: transparent;
+    color: var(--color-text-body);
+  }
+
+  &.clickable {
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--color-olive);
+      outline-offset: 2px;
+    }
+
+    &.natural:hover {
+      background: color-mix(in srgb, var(--color-surface-alt) 92%, var(--color-text));
+    }
+
+    &.olive:hover {
+      background: color-mix(in srgb, var(--color-nav) 92%, var(--color-text));
+    }
+
+    &.black:hover {
+      background: color-mix(in srgb, var(--color-text) 88%, var(--color-text-on-dark));
+    }
+
+    &.empty:hover {
+      background: var(--color-terracotta-tint);
+    }
+  }
+}
