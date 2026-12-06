@@ -1,0 +1,115 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1.5px solid transparent;
+  appearance: none;
+  font-family: inherit;
+  font-weight: var(--weight-bold);
+  line-height: 1;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+
+  &:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 2px;
+  }
+
+  &:disabled,
+  &[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &.big {
+    font-size: var(--text-ui);
+    padding: 16px 24px;
+    border-radius: 12px;
+  }
+
+  &.small {
+    font-size: var(--text-small);
+    padding: 12px 20px;
+    border-radius: 10px;
+  }
+
+  &.primary {
+    --button-color: var(--color-terracotta-strong);
+    --button-contrast: var(--color-text-on-dark);
+    --button-mix: var(--color-text);
+  }
+
+  &.dark {
+    --button-color: var(--color-text);
+    --button-contrast: var(--color-text-on-dark);
+    --button-mix: var(--color-text-on-dark);
+  }
+
+  &.light {
+    --button-color: var(--color-bg);
+    --button-contrast: var(--color-text);
+    --button-mix: var(--color-text);
+  }
+
+  &.solid,
+  &.icon {
+    background-color: var(--button-color);
+    border-color: var(--button-color);
+    color: var(--button-contrast);
+
+    &:hover:not(:disabled):not([disabled]) {
+      background-color: color-mix(in srgb, var(--button-color) 88%, var(--button-mix));
+      border-color: color-mix(in srgb, var(--button-color) 88%, var(--button-mix));
+    }
+
+    &:active:not(:disabled):not([disabled]) {
+      background-color: color-mix(in srgb, var(--button-color) 76%, var(--button-mix));
+      border-color: color-mix(in srgb, var(--button-color) 76%, var(--button-mix));
+    }
+  }
+
+  &.outlined,
+  &.link {
+    background-color: transparent;
+    color: var(--button-color);
+
+    &:hover:not(:disabled):not([disabled]) {
+      background-color: color-mix(in srgb, var(--button-color) 8%, transparent);
+    }
+
+    &:active:not(:disabled):not([disabled]) {
+      background-color: color-mix(in srgb, var(--button-color) 16%, transparent);
+    }
+  }
+
+  &.outlined {
+    border-color: var(--button-color);
+  }
+
+  &.link {
+    gap: 4px;
+    padding: 0;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  &.icon {
+    border-radius: 50%;
+
+    &.big {
+      font-size: 24px;
+      padding: 20px;
+    }
+
+    &.small {
+      font-size: 20px;
+      padding: 16px;
+    }
+  }
+}
