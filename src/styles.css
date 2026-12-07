@@ -28,6 +28,10 @@
 	--color-terracotta: #c66b4e;
 	--color-terracotta-tint: #f3ddd3;
 
+	/* Red */
+	--color-red: #a8474f;
+	--color-red-tint: #f3d6d6;
+
 	/* Typography */
 	--font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
 
