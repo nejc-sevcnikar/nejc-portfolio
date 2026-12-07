@@ -1,0 +1,38 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+
+  .mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background-color: var(--color-olive);
+    color: var(--color-bg);
+    font-size: 14px;
+    font-weight: var(--weight-black);
+    line-height: 1;
+
+    @include mobile {
+      width: 36px;
+      height: 36px;
+    }
+  }
+
+  .name {
+    color: var(--color-text);
+    font-size: 17px;
+    font-weight: var(--weight-black);
+    line-height: 1;
+
+    @include mobile {
+      font-size: 16px;
+    }
+  }
+}
