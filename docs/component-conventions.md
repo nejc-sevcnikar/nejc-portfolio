@@ -33,12 +33,13 @@
 
 ## Typography
 
-- When an element can't use `Text`, apply typography with the mixins from `src/styles/_typography.scss` via `@use "@/styles/typography" as *;`. Never hand-write font-size, weight, line-height, or letter-spacing.
+- All text renders through `Text` with a type preset. Component SCSS adds only colour or small tweaks.
+- When an element can't use `Text`, apply typography with the mixins from `src/styles/_typography.scss` via `@use "@/styles/typography" as *;`.
+- Never hand-write font-size, weight, line-height, or letter-spacing.
 
 ## Tokens
 
 - Prefer existing design tokens in `src/styles.css`.
-- All text renders through `Text` with a type preset. Component SCSS adds only colour or small tweaks, never its own font-size, weight, line-height, or letter-spacing.
 
 ## Workflow
 
