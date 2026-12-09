@@ -9,7 +9,7 @@ export interface ProjectCardProps {
 	image?: string;
 	title: string;
 	description: string;
-	category?: string;
+	category: string;
 	role?: string;
 	tags?: string[];
 	to: string;
@@ -32,20 +32,16 @@ export const ProjectCard = ({
 		<article className={classNames(classes.root, className)} style={styles}>
 			<img className={classes.image} src={image} alt={title} />
 			<div className={classes.body}>
-				{(category || role) && (
-					<div className={classes.kicker}>
-						{category && (
-							<Text type="tag" className={classes.category}>
-								{category}
-							</Text>
-						)}
-						{role && (
-							<Text type="tag" className={classes.role}>
-								{role}
-							</Text>
-						)}
-					</div>
-				)}
+				<div className={classes.kicker}>
+					<Text type="tag" className={classes.category}>
+						{category}
+					</Text>
+					{role && (
+						<Text type="tag" className={classes.role}>
+							{role}
+						</Text>
+					)}
+				</div>
 				<Text type="h3" className={classes.title}>
 					{title}
 				</Text>
