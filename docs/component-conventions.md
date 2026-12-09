@@ -34,6 +34,7 @@
 ## Tokens
 
 - Prefer existing design tokens in `src/styles.css`.
+- All text renders through `Text` with a type preset. Component SCSS adds only colour or small tweaks, never its own font-size, weight, line-height, or letter-spacing.
 
 ## Workflow
 

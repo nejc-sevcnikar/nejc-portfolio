@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import classNames from "classnames";
 import type { CSSProperties } from "react";
 import { Chip } from "../chip/Chip";
+import { Text } from "../text/Text";
 import classes from "./ProjectCard.module.scss";
 
 export interface ProjectCardProps {
@@ -33,12 +34,24 @@ export const ProjectCard = ({
 			<div className={classes.body}>
 				{(category || role) && (
 					<div className={classes.kicker}>
-						{category && <span className={classes.category}>{category}</span>}
-						{role && <span className={classes.role}>{role}</span>}
+						{category && (
+							<Text type="tag" className={classes.category}>
+								{category}
+							</Text>
+						)}
+						{role && (
+							<Text type="tag" className={classes.role}>
+								{role}
+							</Text>
+						)}
 					</div>
 				)}
-				<span className={classes.title}>{title}</span>
-				<p className={classes.description}>{description}</p>
+				<Text type="h3" className={classes.title}>
+					{title}
+				</Text>
+				<Text type="ui" className={classes.description}>
+					{description}
+				</Text>
 				{tags?.length ? (
 					<div className={classes.tags}>
 						{tags.map((tag) => (
