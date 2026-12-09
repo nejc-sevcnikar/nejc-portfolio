@@ -1,99 +1,64 @@
+@use "@/styles/typography" as *;
+
 .root {
-	font-family: var(--font-sans);
+  font-family: var(--font-sans);
 }
 
 .display {
-	font-size: var(--text-display);
-	font-weight: var(--weight-black);
-	line-height: var(--leading-display);
-	letter-spacing: var(--tracking-display);
+  @include display;
 }
 
 .h1 {
-	font-size: var(--text-h1);
-	font-weight: var(--weight-bold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include h1;
 }
 
 .h2Xl {
-	font-size: var(--text-h2-xl);
-	font-weight: var(--weight-bold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include h2-xl;
 }
 
 .h2 {
-	font-size: var(--text-h2);
-	font-weight: var(--weight-bold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include h2;
 }
 
 .h2Sm {
-	font-size: var(--text-h2-sm);
-	font-weight: var(--weight-bold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include h2-sm;
 }
 
 .h3 {
-	font-size: var(--text-h3);
-	font-weight: var(--weight-semibold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include h3;
 }
 
 /* Same size as h2. No stat-specific leading or tracking tokens. */
 .stat {
-	font-size: var(--text-stat);
-	font-weight: var(--weight-bold);
-	line-height: var(--leading-heading);
-	letter-spacing: var(--tracking-heading);
+  @include stat;
 }
 
 .lead {
-	font-size: var(--text-lead);
-	font-weight: var(--weight-regular);
-	line-height: var(--leading-body);
+  @include lead;
 }
 
 .card {
-	font-size: var(--text-card);
-	font-weight: var(--weight-regular);
-	line-height: var(--leading-card);
+  @include card;
 }
 
 .body {
-	font-size: var(--text-body);
-	font-weight: var(--weight-regular);
-	line-height: var(--leading-body);
+  @include body;
 }
 
 .ui {
-	font-size: var(--text-ui);
-	font-weight: var(--weight-medium);
-	line-height: var(--leading-body);
+  @include ui;
 }
 
 .small {
-	font-size: var(--text-small);
-	font-weight: var(--weight-regular);
-	line-height: var(--leading-body);
+  @include small;
 }
 
 /* No tag-specific tracking token. Caps tracking is the small-label step. */
 .tag {
-	font-size: var(--text-tag);
-	font-weight: var(--weight-medium);
-	line-height: var(--leading-body);
-	letter-spacing: var(--tracking-caps);
+  @include tag;
 }
 
 /* No --text-eyebrow size token. Section labels use the small size. */
 .eyebrow {
-	font-size: var(--text-small);
-	font-weight: var(--weight-semibold);
-	line-height: var(--leading-body);
-	letter-spacing: var(--tracking-eyebrow);
+  @include eyebrow;
 }
