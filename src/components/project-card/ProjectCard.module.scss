@@ -55,21 +55,8 @@
     }
 
     .cta {
-      padding-top: 4px;
-      color: var(--color-text);
-      font-size: var(--text-ui);
-      font-weight: var(--weight-bold);
-      line-height: var(--leading-body);
-      text-decoration: none;
-
-      &:hover {
-        text-decoration: underline;
-      }
-
-      &:focus-visible {
-        outline: 2px solid var(--color-olive);
-        outline-offset: 2px;
-      }
+      align-self: flex-start;
+      margin-top: 4px;
     }
   }
 }

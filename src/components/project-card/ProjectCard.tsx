@@ -1,6 +1,6 @@
-import { Link } from "@tanstack/react-router";
 import classNames from "classnames";
 import type { CSSProperties } from "react";
+import { Button } from "../button/Button";
 import { Chip } from "../chip/Chip";
 import { Text } from "../text/Text";
 import classes from "./ProjectCard.module.scss";
@@ -59,9 +59,14 @@ export const ProjectCard = ({
 						))}
 					</div>
 				) : null}
-				<Link className={classes.cta} to={to}>
-					View case study →
-				</Link>
+				<Button
+					type="link"
+					color="dark"
+					href={to}
+					text="View case study"
+					trailingIcon="→"
+					className={classes.cta}
+				/>
 			</div>
 		</article>
 	);
