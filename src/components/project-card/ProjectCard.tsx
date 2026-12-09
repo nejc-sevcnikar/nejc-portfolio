@@ -37,7 +37,7 @@ export const ProjectCard = ({
 						{role && <span className={classes.role}>{role}</span>}
 					</div>
 				)}
-				<h3 className={classes.title}>{title}</h3>
+				<span className={classes.title}>{title}</span>
 				<p className={classes.description}>{description}</p>
 				{tags?.length ? (
 					<div className={classes.tags}>
