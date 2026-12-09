@@ -31,6 +31,10 @@
 - Desktop-first. Use the mixins from `src/styles/_breakpoints.scss` (`small` 480px, `mobile` 760px, `tablet` 1024px, `laptop` 1280px) via `@use "@/styles/breakpoints" as *;`.
 - Never hand-write media queries.
 
+## Typography
+
+- When an element can't use `Text`, apply typography with the mixins from `src/styles/_typography.scss` via `@use "@/styles/typography" as *;`. Never hand-write font-size, weight, line-height, or letter-spacing.
+
 ## Tokens
 
 - Prefer existing design tokens in `src/styles.css`.
