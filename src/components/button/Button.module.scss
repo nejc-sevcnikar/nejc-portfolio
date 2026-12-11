@@ -1,3 +1,5 @@
+@use "@/styles/typography" as *;
+
 .root {
   display: inline-flex;
   align-items: center;
@@ -110,5 +112,15 @@
       font-size: 20px;
       padding: 16px;
     }
+  }
+
+  &.nav {
+    @include ui;
+    padding: 8px 0;
+    border-radius: 0;
+    border-width: 0 0 2px;
+    border-color: transparent;
+    background-color: transparent;
+    color: var(--color-text-body);
   }
 }

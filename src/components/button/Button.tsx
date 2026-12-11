@@ -2,7 +2,7 @@ import classNames from "classnames";
 import type { MouseEventHandler, ReactNode } from "react";
 import classes from "./Button.module.scss";
 
-export type ButtonType = "solid" | "outlined" | "link" | "icon";
+export type ButtonType = "solid" | "outlined" | "link" | "icon" | "nav";
 export type ButtonColor = "primary" | "dark" | "light";
 export type ButtonSize = "big" | "small";
 
