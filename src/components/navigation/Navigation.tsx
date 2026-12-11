@@ -8,6 +8,19 @@ import { Logo } from "../logo/Logo";
 import { Toggle } from "../toggle/Toggle";
 import classes from "./Navigation.module.scss";
 
+const links = [
+	{ href: "/", text: "Home" },
+	{ href: "/about", text: "About" },
+	{ href: "/experience", text: "Experience" },
+	{ href: "/projects", text: "Projects" },
+	{ href: "/contact", text: "Contact" },
+];
+
+const languageOptions = [
+	{ value: "en", label: "EN" },
+	{ value: "sl", label: "SL" },
+];
+
 export interface NavigationProps {
 	className?: string;
 	styles?: CSSProperties;
@@ -27,13 +40,7 @@ export const Navigation = ({
 			<div className={classes.inner}>
 				<Logo />
 				<nav className={classes.links}>
-					{[
-						{ href: "/", text: "Home" },
-						{ href: "/about", text: "About" },
-						{ href: "/experience", text: "Experience" },
-						{ href: "/projects", text: "Projects" },
-						{ href: "/contact", text: "Contact" },
-					].map((link) => (
+					{links.map((link) => (
 						<Button
 							key={link.href}
 							type="nav"
@@ -45,10 +52,7 @@ export const Navigation = ({
 				</nav>
 				<div className={classes.actions}>
 					<Toggle
-						options={[
-							{ value: "en", label: "EN" },
-							{ value: "sl", label: "SL" },
-						]}
+						options={languageOptions}
 						value={language}
 						onChange={setLanguage}
 					/>
