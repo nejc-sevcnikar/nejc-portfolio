@@ -10,7 +10,6 @@ export interface ButtonProps {
 	type?: ButtonType;
 	color?: ButtonColor;
 	size?: ButtonSize;
-	active?: boolean;
 	leadIcon?: ReactNode;
 	trailingIcon?: ReactNode;
 	text?: string;
@@ -25,7 +24,6 @@ export const Button = ({
 	type = "solid",
 	color = "primary",
 	size = "big",
-	active,
 	leadIcon,
 	trailingIcon,
 	text,
@@ -48,7 +46,6 @@ export const Button = ({
 				classes[type],
 				classes[color],
 				classes[size],
-				active && classes.active,
 				className,
 			)}
 		>

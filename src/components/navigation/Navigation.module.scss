@@ -24,6 +24,11 @@
       display: flex;
       align-items: center;
       gap: 32px;
+
+      .active {
+        color: var(--color-text);
+        border-bottom-color: var(--color-text);
+      }
     }
 
     .actions {

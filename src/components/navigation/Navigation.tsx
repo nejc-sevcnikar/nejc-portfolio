@@ -39,7 +39,7 @@ export const Navigation = ({
 							type="nav"
 							href={link.href}
 							text={link.text}
-							active={pathname === link.href}
+							className={pathname === link.href ? classes.active : undefined}
 						/>
 					))}
 				</nav>

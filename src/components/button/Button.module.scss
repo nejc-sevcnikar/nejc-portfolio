@@ -122,10 +122,5 @@
     border-color: transparent;
     background-color: transparent;
     color: var(--color-text-body);
-
-    &.active {
-      color: var(--color-text);
-      border-bottom-color: var(--color-text);
-    }
   }
 }
