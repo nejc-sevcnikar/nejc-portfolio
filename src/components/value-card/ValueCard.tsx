@@ -6,7 +6,7 @@ import classes from "./ValueCard.module.scss";
 export interface ValueCardProps {
 	title: string;
 	description: string;
-	icon?: ReactNode;
+	icon: ReactNode;
 	className?: string;
 	styles?: CSSProperties;
 }
@@ -20,7 +20,7 @@ export const ValueCard = ({
 }: ValueCardProps) => {
 	return (
 		<article className={classNames(classes.root, className)} style={styles}>
-			{icon ? <div className={classes.slot}>{icon}</div> : null}
+			<div className={classes.slot}>{icon}</div>
 			<Text type="h3" className={classes.title}>
 				{title}
 			</Text>
