@@ -1,11 +1,10 @@
-import { Link } from "@tanstack/react-router";
+import { useLocation } from "@tanstack/react-router";
 import classNames from "classnames";
 import { type CSSProperties, useState } from "react";
 import { Button } from "../button/Button";
 import { IconBox } from "../icon-box/IconBox";
 import { MenuIcon } from "../icons/MenuIcon";
 import { Logo } from "../logo/Logo";
-import { Text } from "../text/Text";
 import { Toggle } from "../toggle/Toggle";
 import classes from "./Navigation.module.scss";
 
@@ -21,32 +20,28 @@ export const Navigation = ({
 	onMenuClick,
 }: NavigationProps) => {
 	const [language, setLanguage] = useState("en");
+	const pathname = useLocation({ select: (location) => location.pathname });
 
 	return (
 		<header className={classNames(classes.root, className)} style={styles}>
 			<div className={classes.inner}>
 				<Logo />
 				<nav className={classes.links}>
-					<Link
-						to="/"
-						className={classes.link}
-						activeOptions={{ exact: true }}
-						activeProps={{ className: classes.active }}
-					>
-						<Text type="ui">Home</Text>
-					</Link>
-					<a className={classes.link} href="/about">
-						<Text type="ui">About</Text>
-					</a>
-					<a className={classes.link} href="/experience">
-						<Text type="ui">Experience</Text>
-					</a>
-					<a className={classes.link} href="/projects">
-						<Text type="ui">Projects</Text>
-					</a>
-					<a className={classes.link} href="/contact">
-						<Text type="ui">Contact</Text>
-					</a>
+					{[
+						{ href: "/", text: "Home" },
+						{ href: "/about", text: "About" },
+						{ href: "/experience", text: "Experience" },
+						{ href: "/projects", text: "Projects" },
+						{ href: "/contact", text: "Contact" },
+					].map((link) => (
+						<Button
+							key={link.href}
+							type="nav"
+							href={link.href}
+							text={link.text}
+							active={pathname === link.href}
+						/>
+					))}
 				</nav>
 				<div className={classes.actions}>
 					<Toggle
