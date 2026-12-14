@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-
 import LoyaltyStars from "@/compositions/projects/loyalty-stars/LoyaltyStars";
 import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 

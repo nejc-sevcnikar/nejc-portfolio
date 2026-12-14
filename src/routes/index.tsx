@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-
 import Home from "@/compositions/home/Home";
 import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 
