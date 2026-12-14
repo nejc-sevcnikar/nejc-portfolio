@@ -1,11 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-export const Route = createFileRoute("/")({ component: Home });
+import Home from "@/compositions/home/Home";
+import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 
-function Home() {
+export const Route = createFileRoute("/")({ component: RouteComponent });
+
+function RouteComponent() {
 	return (
-		<main>
-			<h1>Hello World</h1>
-		</main>
+		<BasicLayout>
+			<Home />
+		</BasicLayout>
 	);
 }
