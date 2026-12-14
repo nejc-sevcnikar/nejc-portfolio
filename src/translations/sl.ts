@@ -10,10 +10,6 @@ export const sl: Translations = {
 	},
 	hireMe: "Najemi me",
 	openMenu: "Odpri meni",
-	language: {
-		en: "EN",
-		sl: "SL",
-	},
 	pages: {
 		home: "Domov",
 		about: "O meni",

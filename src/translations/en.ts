@@ -8,10 +8,6 @@ export const en = {
 	},
 	hireMe: "Hire me",
 	openMenu: "Open menu",
-	language: {
-		en: "EN",
-		sl: "SL",
-	},
 	pages: {
 		home: "Home",
 		about: "About",

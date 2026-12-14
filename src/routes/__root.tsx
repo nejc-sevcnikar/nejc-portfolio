@@ -25,7 +25,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 	const { locale } = useTranslation();
 
 	return (
-		<html lang={locale}>
+		<html lang={locale === "sl" ? "sl" : "en"}>
 			<head>
 				<HeadContent />
 			</head>

@@ -17,7 +17,10 @@ const links = [
 	{ key: "contact", href: "/contact" },
 ] as const;
 
-const languageOptions = [{ value: "en" }, { value: "sl" }] as const;
+const languageOptions = [
+	{ value: "en", label: "EN" },
+	{ value: "sl", label: "SL" },
+];
 
 export interface NavigationProps {
 	className?: string;
@@ -33,6 +36,7 @@ export const Navigation = ({
 	const { t, locale } = useTranslation();
 	const navigate = useNavigate();
 	const pathname = useLocation({ select: (location) => location.pathname });
+	const prefix = locale === "sl" ? "/sl" : "";
 
 	return (
 		<header className={classNames(classes.root, className)} style={styles}>
@@ -41,9 +45,7 @@ export const Navigation = ({
 				<nav className={classes.links}>
 					{links.map((link) => {
 						const href =
-							locale === "sl"
-								? `/sl${link.href === "/" ? "" : link.href}`
-								: link.href;
+							link.href === "/" ? prefix || "/" : `${prefix}${link.href}`;
 
 						return (
 							<Button
@@ -58,10 +60,7 @@ export const Navigation = ({
 				</nav>
 				<div className={classes.actions}>
 					<Toggle
-						options={languageOptions.map((option) => ({
-							value: option.value,
-							label: t.language[option.value],
-						}))}
+						options={languageOptions}
 						value={locale}
 						onChange={(value) => {
 							navigate({
@@ -77,7 +76,7 @@ export const Navigation = ({
 						type="solid"
 						color="primary"
 						size="small"
-						href={locale === "sl" ? "/sl/contact" : "/contact"}
+						href={`${prefix}/contact`}
 						text={t.hireMe}
 					/>
 				</div>
