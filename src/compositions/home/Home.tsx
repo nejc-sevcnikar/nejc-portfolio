@@ -1,11 +1,15 @@
+import { Text } from "@/components/text/Text";
+import { useTranslation } from "@/hooks/useTranslation";
 import "./Home.module.scss";
 
 export interface HomeProps {
-  placeholder?: string;
+	placeholder?: string;
 }
 
-const Home = ({ placeholder = "Home" }: HomeProps) => {
-  return <p>{placeholder}</p>;
+const Home = ({ placeholder }: HomeProps) => {
+	const { t } = useTranslation();
+
+	return <Text>{placeholder ?? t.pages.home}</Text>;
 };
 
 export default Home;

@@ -1,13 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
-import Contact from "@/compositions/contact/Contact";
+import Home from "@/compositions/home/Home";
 import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 
-export const Route = createFileRoute("/contact")({ component: RouteComponent });
+export const Route = createFileRoute("/{-$locale}/")({
+	component: RouteComponent,
+});
 
 function RouteComponent() {
 	return (
 		<BasicLayout>
-			<Contact />
+			<Home />
 		</BasicLayout>
 	);
 }

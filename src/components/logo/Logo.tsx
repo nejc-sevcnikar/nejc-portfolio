@@ -9,7 +9,9 @@ export interface LogoProps {
 export const Logo = ({ className }: LogoProps) => {
 	return (
 		<Link
-			to="/"
+			to="/{-$locale}"
+			params={(prev) => ({ locale: prev.locale })}
+			activeOptions={{ exact: true }}
 			aria-label="Nejc Sevčnikar"
 			className={classNames(classes.root, className)}
 		>
