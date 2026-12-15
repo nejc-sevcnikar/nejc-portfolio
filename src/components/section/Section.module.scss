@@ -1,0 +1,39 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  padding-block: 88px;
+
+  @include tablet {
+    padding-block: 56px;
+  }
+
+  &.bg {
+    background-color: var(--color-bg);
+  }
+
+  &.surface {
+    background-color: var(--color-surface);
+  }
+
+  &.surface-alt {
+    background-color: var(--color-surface-alt);
+  }
+
+  &.nav {
+    background-color: var(--color-nav);
+  }
+
+  .inner {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+
+    @include laptop {
+      padding-inline: 32px;
+    }
+
+    @include tablet {
+      padding-inline: 16px;
+    }
+  }
+}
