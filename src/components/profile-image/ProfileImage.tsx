@@ -49,6 +49,7 @@ export const ProfileImage = ({
 			)}
 			{title ? (
 				<TitleAndValue
+					gap={4}
 					className={classes.badge}
 					title={title}
 					value={value}

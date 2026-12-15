@@ -10,6 +10,7 @@ export interface TitleAndValueProps {
 	valueType?: TextType;
 	className?: string;
 	children?: ReactNode;
+	gap?: number;
 	styles?: {
 		titleClass?: string;
 		valueClass?: string;
@@ -23,10 +24,11 @@ export const TitleAndValue = ({
 	valueType = "body",
 	className,
 	children,
+	gap = 12,
 	styles,
 }: TitleAndValueProps) => {
 	return (
-		<section className={classNames(classes?.root, className)}>
+		<section className={classNames(classes?.root, className)} style={{ gap }}>
 			<Text type={titleType} className={styles?.titleClass}>
 				{title}
 			</Text>

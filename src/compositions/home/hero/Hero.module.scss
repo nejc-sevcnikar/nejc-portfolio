@@ -10,13 +10,14 @@
 
   .grid {
     display: grid;
-    grid-template-columns: 1.35fr 1fr;
+    grid-template-columns: 3fr 2fr;
     gap: 72px;
     align-items: center;
 
     @include tablet {
       grid-template-columns: 1fr;
       gap: 36px;
+      justify-items: center;
     }
 
     .copy {

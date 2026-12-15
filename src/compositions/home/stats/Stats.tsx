@@ -11,18 +11,11 @@ const stats = [
 	{ value: "B.Sc.", label: "degree" },
 ] as const;
 
-export interface StatsProps {
-	className?: string;
-}
-
-const Stats = ({ className }: StatsProps) => {
+const Stats = () => {
 	const { t } = useTranslation();
 
 	return (
-		<Section
-			backgroundColor="surface-alt"
-			className={classNames(classes.root, className)}
-		>
+		<Section backgroundColor="surface-alt" className={classNames(classes.root)}>
 			<div className={classes.row}>
 				{stats.map((stat) => (
 					<TitleAndValue
