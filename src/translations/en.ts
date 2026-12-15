@@ -11,6 +11,7 @@ export const en = {
 	closeMenu: "Close menu",
 	language: "Language",
 	location: "Maribor, Slovenia · CET",
+	copyright: "© 2026 Nejc Sevčnikar · Maribor, Slovenia",
 	pages: {
 		home: "Home",
 		about: "About",
