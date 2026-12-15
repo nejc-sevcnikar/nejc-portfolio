@@ -10,31 +10,29 @@ export const CtaBand = () => {
 	const prefix = locale === "sl" ? "/sl" : "";
 
 	return (
-		<Section>
-			<div className={classes.root}>
-				<TitleAndValue
-					className={classes.copy}
-					title={t.ctaBand.heading}
-					titleType="h2-xl"
-					value={t.ctaBand.text}
-					valueType="lead"
-					styles={{ titleClass: classes.title, valueClass: classes.value }}
-				/>
-				<Button
-					type="solid"
-					color="dark"
-					size="big"
-					href={`${prefix}/contact`}
-					text={t.ctaBand.message}
-				/>
-				<Button
-					type="solid"
-					color="light"
-					size="big"
-					href={linkedInUrl}
-					text={t.ctaBand.linkedIn}
-				/>
-			</div>
+		<Section styles={{ innerClass: classes.root }}>
+			<TitleAndValue
+				className={classes.copy}
+				title={t.ctaBand.heading}
+				titleType="h2-xl"
+				value={t.ctaBand.text}
+				valueType="lead"
+				styles={{ titleClass: classes.title, valueClass: classes.value }}
+			/>
+			<Button
+				type="solid"
+				color="dark"
+				size="big"
+				href={`${prefix}/contact`}
+				text={t.ctaBand.message}
+			/>
+			<Button
+				type="solid"
+				color="light"
+				size="big"
+				href={linkedInUrl}
+				text={t.ctaBand.linkedIn}
+			/>
 		</Section>
 	);
 };
