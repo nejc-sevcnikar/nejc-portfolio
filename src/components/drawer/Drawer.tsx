@@ -26,8 +26,8 @@ export const Drawer = ({
 				className,
 			)}
 			style={styles}
-			aria-hidden={open ? undefined : true}
-			inert={open ? undefined : true}
+			aria-hidden={!open}
+			inert={!open}
 		>
 			{children}
 		</div>

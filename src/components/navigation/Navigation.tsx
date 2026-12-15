@@ -38,12 +38,19 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 	const pathname = useLocation({ select: (location) => location.pathname });
 	const prefix = locale === "sl" ? "/sl" : "";
 	const [open, setOpen] = useState(false);
-	const [prevPathname, setPrevPathname] = useState(pathname);
-
-	if (prevPathname !== pathname) {
-		setPrevPathname(pathname);
-		setOpen(false);
-	}
+	const navLinks = links.map((link) => ({
+		...link,
+		href: link.href === "/" ? prefix || "/" : `${prefix}${link.href}`,
+	}));
+	const changeLocale = (value: string) => {
+		navigate({
+			to: ".",
+			params: (prev) => ({
+				...prev,
+				locale: value === "en" ? undefined : value,
+			}),
+		});
+	};
 
 	useEffect(() => {
 		document.body.style.overflow = open ? "hidden" : "";
@@ -58,34 +65,21 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 			<div className={classes.inner}>
 				<Logo />
 				<nav className={classes.links}>
-					{links.map((link) => {
-						const href =
-							link.href === "/" ? prefix || "/" : `${prefix}${link.href}`;
-
-						return (
-							<Button
-								key={link.key}
-								type="nav"
-								href={href}
-								text={t.nav[link.key]}
-								className={pathname === href ? classes.active : undefined}
-							/>
-						);
-					})}
+					{navLinks.map((link) => (
+						<Button
+							key={link.key}
+							type="nav"
+							href={link.href}
+							text={t.nav[link.key]}
+							className={pathname === link.href ? classes.active : undefined}
+						/>
+					))}
 				</nav>
 				<div className={classes.actions}>
 					<Toggle
 						options={languageOptions}
 						value={locale}
-						onChange={(value) => {
-							navigate({
-								to: ".",
-								params: (prev) => ({
-									...prev,
-									locale: value === "en" ? undefined : value,
-								}),
-							});
-						}}
+						onChange={changeLocale}
 					/>
 					<Button
 						type="solid"
@@ -104,21 +98,16 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 			</div>
 			<Drawer open={open} className={classes.drawer}>
 				<nav>
-					{links.map((link) => {
-						const href =
-							link.href === "/" ? prefix || "/" : `${prefix}${link.href}`;
-
-						return (
-							<Button
-								key={link.key}
-								type="menu"
-								href={href}
-								text={t.nav[link.key]}
-								className={pathname === href ? classes.active : undefined}
-								onClick={() => setOpen(false)}
-							/>
-						);
-					})}
+					{navLinks.map((link) => (
+						<Button
+							key={link.key}
+							type="menu"
+							href={link.href}
+							text={t.nav[link.key]}
+							className={pathname === link.href ? classes.active : undefined}
+							onClick={() => setOpen(false)}
+						/>
+					))}
 				</nav>
 				<div className={classes.footer}>
 					<div className={classes.language}>
@@ -127,15 +116,7 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 							size="large"
 							options={languageOptions}
 							value={locale}
-							onChange={(value) => {
-								navigate({
-									to: ".",
-									params: (prev) => ({
-										...prev,
-										locale: value === "en" ? undefined : value,
-									}),
-								});
-							}}
+							onChange={changeLocale}
 						/>
 					</div>
 					<Button
