@@ -1,77 +1,75 @@
 @use "@/styles/breakpoints" as *;
 
 .root {
-  .section {
-    padding-block: 80px 96px;
+  padding-block: 80px 96px;
+
+  @include tablet {
+    padding-block: 36px 56px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 72px;
+    align-items: center;
 
     @include tablet {
-      padding-block: 36px 56px;
+      grid-template-columns: 1fr;
+      gap: 36px;
     }
 
-    .grid {
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 72px;
-      align-items: center;
+    .copy {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
 
-      @include tablet {
-        grid-template-columns: 1fr;
-        gap: 36px;
+      .dot {
+        color: var(--color-olive);
       }
 
-      .copy {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
+      .title {
+        margin-top: 24px;
+        margin-bottom: 0;
+        color: var(--color-text);
 
-        .dot {
+        @include tablet {
+          margin-top: 20px;
+        }
+
+        .highlight {
           color: var(--color-olive);
         }
+      }
 
-        .title {
-          margin-top: 24px;
-          margin-bottom: 0;
-          color: var(--color-text);
+      .lead {
+        margin-top: 24px;
+        margin-bottom: 0;
+        color: var(--color-text-muted);
 
-          @include tablet {
-            margin-top: 20px;
-          }
-
-          .highlight {
-            color: var(--color-olive);
-          }
-        }
-
-        .lead {
-          margin-top: 24px;
-          margin-bottom: 0;
-          color: var(--color-text-muted);
-
-          @include tablet {
-            margin-top: 16px;
-          }
-        }
-
-        .actions {
-          margin-top: 36px;
-
-          @include tablet {
-            align-self: stretch;
-            margin-top: 28px;
-          }
-
-          .button {
-            @include tablet {
-              width: 100%;
-            }
-          }
+        @include tablet {
+          margin-top: 16px;
         }
       }
 
-      .photo {
+      .actions {
+        margin-top: 36px;
+
         @include tablet {
-          --profile-image-aspect-ratio: 4 / 5 !important;
+          align-self: stretch;
+          margin-top: 28px;
         }
+
+        .button {
+          @include tablet {
+            width: 100%;
+          }
+        }
+      }
+    }
+
+    .photo {
+      @include tablet {
+        --profile-image-aspect-ratio: 4 / 5 !important;
       }
     }
   }
