@@ -25,6 +25,17 @@ export const en = {
 		projects: "Projects",
 		contact: "Contact",
 	},
+	home: {
+		hero: {
+			badge: "Open to new frontend roles",
+			title: "I build clean, component-driven interfaces with ",
+			titleHighlight: "React, Next.js & TypeScript.",
+			lead: "Frontend Engineer from Maribor, Slovenia, with 5+ years of professional experience building complex web applications for fintech, blockchain and edtech products.",
+			getInTouch: "Get in touch",
+			photoValue: "5+ yrs",
+			photoLabel: "shipping production frontends",
+		},
+	},
 	projectNotFound: "Project not found",
 };
 
