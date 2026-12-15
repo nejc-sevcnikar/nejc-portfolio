@@ -21,5 +21,16 @@ export const sl: Translations = {
 		projects: "Projekti",
 		contact: "Kontakt",
 	},
+	home: {
+		hero: {
+			badge: "Odprt za nove frontend vloge",
+			title: "Gradim čiste, na komponentah temelječe vmesnike z ",
+			titleHighlight: "React, Next.js in TypeScript.",
+			lead: "Frontend inženir iz Maribora, s 5+ leti profesionalnih izkušenj pri gradnji kompleksnih spletnih aplikacij za fintech, blockchain in edtech produkte.",
+			getInTouch: "Stopi v stik",
+			photoValue: "5+ let",
+			photoLabel: "razvoja produkcijskih frontendov",
+		},
+	},
 	projectNotFound: "Projekt ni bil najden",
 };

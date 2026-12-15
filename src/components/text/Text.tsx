@@ -2,7 +2,7 @@ import classNames from "classnames";
 import type { ReactNode } from "react";
 import classes from "./Text.module.scss";
 
-export type TextElement = "div" | "span";
+export type TextElement = "div" | "span" | "h1" | "p";
 
 export type TextType =
 	| "display"
