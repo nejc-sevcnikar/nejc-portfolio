@@ -1,4 +1,5 @@
 @use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
 
 .root {
   padding-block: 80px 96px;
@@ -28,8 +29,9 @@
       }
 
       .title {
+        @include h1;
+        margin: 0;
         margin-top: 24px;
-        margin-bottom: 0;
         color: var(--color-text);
 
         @include tablet {
@@ -42,8 +44,9 @@
       }
 
       .lead {
+        @include lead;
+        margin: 0;
         margin-top: 24px;
-        margin-bottom: 0;
         color: var(--color-text-muted);
 
         @include tablet {

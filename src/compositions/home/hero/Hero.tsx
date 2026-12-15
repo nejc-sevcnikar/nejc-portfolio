@@ -3,7 +3,6 @@ import { Chip } from "@/components/chip/Chip";
 import { StatusDot } from "@/components/icons/StatusDot";
 import { ProfileImage } from "@/components/profile-image/ProfileImage";
 import { Section } from "@/components/section/Section";
-import { Text } from "@/components/text/Text";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./Hero.module.scss";
 
@@ -20,15 +19,13 @@ export const Hero = () => {
 						leadIcon={<StatusDot className={classes.dot} />}
 						text={t.home.hero.badge}
 					/>
-					<Text as="h1" type="h1" className={classes.title}>
+					<h1 className={classes.title}>
 						{t.home.hero.title}
 						<span className={classes.highlight}>
 							{t.home.hero.titleHighlight}
 						</span>
-					</Text>
-					<Text as="p" type="lead" className={classes.lead}>
-						{t.home.hero.lead}
-					</Text>
+					</h1>
+					<p className={classes.lead}>{t.home.hero.lead}</p>
 					<div className={classes.actions}>
 						<Button
 							type="solid"
