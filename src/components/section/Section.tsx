@@ -8,12 +8,16 @@ export interface SectionProps {
 	backgroundColor?: SectionBackgroundColor;
 	children: ReactNode;
 	className?: string;
+	styles?: {
+		innerClass?: string;
+	};
 }
 
 export const Section = ({
 	backgroundColor,
 	children,
 	className,
+	styles,
 }: SectionProps) => {
 	return (
 		<section
@@ -23,7 +27,9 @@ export const Section = ({
 				className,
 			)}
 		>
-			<div className={classes.inner}>{children}</div>
+			<div className={classNames(classes.inner, styles?.innerClass)}>
+				{children}
+			</div>
 		</section>
 	);
 };

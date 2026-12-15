@@ -20,13 +20,13 @@ export const Hero = () => {
 						leadIcon={<StatusDot className={classes.dot} />}
 						text={t.home.hero.badge}
 					/>
-					<Text as="div" type="h1" className={classes.title}>
+					<Text type="h1" className={classes.title}>
 						{t.home.hero.title}
 						<span className={classes.highlight}>
 							{t.home.hero.titleHighlight}
 						</span>
 					</Text>
-					<Text as="div" type="lead" className={classes.lead}>
+					<Text type="lead" className={classes.lead}>
 						{t.home.hero.lead}
 					</Text>
 					<div className={classes.actions}>
