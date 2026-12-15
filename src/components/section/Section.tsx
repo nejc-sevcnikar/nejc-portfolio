@@ -2,11 +2,9 @@ import classNames from "classnames";
 import type { CSSProperties, ReactNode } from "react";
 import classes from "./Section.module.scss";
 
-export type SectionType = "default" | "band";
-
 export interface SectionProps {
-	type?: SectionType;
-	children?: ReactNode;
+	type?: "band";
+	children: ReactNode;
 	className?: string;
 	styles?: CSSProperties;
 }
