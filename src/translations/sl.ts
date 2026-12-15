@@ -20,6 +20,12 @@ export const sl: Translations = {
 		soleFrontend: "projekti kot edini frontend razvijalec",
 		degree: "Računalništvo, Univerza v Mariboru",
 	},
+	ctaBand: {
+		heading: "Zgradimo nekaj zanesljivega.",
+		text: "Iščete frontend razvijalca za svojo ekipo? Z veseljem prisluhnem.",
+		message: "Pošlji sporočilo",
+		linkedIn: "LinkedIn",
+	},
 	pages: {
 		home: "Domov",
 		about: "O meni",

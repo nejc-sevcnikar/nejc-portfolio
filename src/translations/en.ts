@@ -18,6 +18,12 @@ export const en = {
 		soleFrontend: "projects as the sole frontend developer",
 		degree: "Computer Science, University of Maribor",
 	},
+	ctaBand: {
+		heading: "Let's build something reliable.",
+		text: "Looking for a frontend engineer for your team? I'd love to hear about it.",
+		message: "Send a message",
+		linkedIn: "LinkedIn",
+	},
 	pages: {
 		home: "Home",
 		about: "About",
