@@ -1,4 +1,5 @@
 import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
+import { useTranslation } from "@/hooks/useTranslation";
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
@@ -21,8 +22,10 @@ export const Route = createRootRoute({
 });
 
 function RootDocument({ children }: { children: React.ReactNode }) {
+	const { locale } = useTranslation();
+
 	return (
-		<html lang="en">
+		<html lang={locale === "sl" ? "sl" : "en"}>
 			<head>
 				<HeadContent />
 			</head>

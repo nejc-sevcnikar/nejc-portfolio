@@ -1,11 +1,15 @@
+import { Text } from "@/components/text/Text";
+import { useTranslation } from "@/hooks/useTranslation";
 import "./About.module.scss";
 
 export interface AboutProps {
-  placeholder?: string;
+	placeholder?: string;
 }
 
-const About = ({ placeholder = "About" }: AboutProps) => {
-  return <p>{placeholder}</p>;
+const About = ({ placeholder }: AboutProps) => {
+	const { t } = useTranslation();
+
+	return <Text>{placeholder ?? t.pages.about}</Text>;
 };
 
 export default About;
