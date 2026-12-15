@@ -7,7 +7,7 @@
     padding-block: 32px;
 
     @include mobile {
-      padding: 28px 0 36px;
+      padding-block: 28px 36px;
     }
 
     .row {
