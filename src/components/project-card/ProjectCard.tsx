@@ -1,66 +1,63 @@
 import classNames from "classnames";
-import type { CSSProperties } from "react";
+import { useTranslation } from "@/hooks/useTranslation";
 import { Button } from "../button/Button";
 import { Chip } from "../chip/Chip";
 import { Text } from "../text/Text";
 import classes from "./ProjectCard.module.scss";
 
 export interface ProjectCardProps {
-	image?: string;
+	image: string;
 	title: string;
 	description: string;
 	category: string;
-	role?: string;
-	tags?: string[];
-	to: string;
+	roleShort?: string;
+	tags: string[];
+	href: string;
 	className?: string;
-	styles?: CSSProperties;
 }
 
 export const ProjectCard = ({
-	image = "https://picsum.photos/seed/project/768/400",
+	image,
 	title,
 	description,
 	category,
-	role,
+	roleShort,
 	tags,
-	to,
+	href,
 	className,
-	styles,
 }: ProjectCardProps) => {
+	const { t } = useTranslation();
+
 	return (
-		<article className={classNames(classes.root, className)} style={styles}>
+		<article className={classNames(classes.root, className)}>
 			<img className={classes.image} src={image} alt={title} />
 			<div className={classes.body}>
 				<div className={classes.kicker}>
 					<Text type="tag" className={classes.category}>
 						{category}
 					</Text>
-					{role && (
+					{roleShort && (
 						<Text type="tag" className={classes.role}>
-							{role}
+							{roleShort}
 						</Text>
 					)}
 				</div>
 				<Text type="h3" className={classes.title}>
 					{title}
 				</Text>
-				<Text type="ui" className={classes.description}>
+				<Text type="body" className={classes.description}>
 					{description}
 				</Text>
-				{tags?.length ? (
-					<div className={classes.tags}>
-						{tags.map((tag) => (
-							<Chip key={tag} text={tag} />
-						))}
-					</div>
-				) : null}
+				<div className={classes.tags}>
+					{tags.slice(0, 3).map((tag) => (
+						<Chip key={tag} color="natural" text={tag} />
+					))}
+				</div>
 				<Button
 					type="link"
 					color="dark"
-					href={to}
-					text="View case study"
-					trailingIcon="→"
+					href={href}
+					text={t.viewCaseStudy}
 					className={classes.cta}
 				/>
 			</div>
