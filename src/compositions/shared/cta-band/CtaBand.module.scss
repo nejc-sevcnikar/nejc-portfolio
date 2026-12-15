@@ -2,14 +2,18 @@
 
 .root {
   position: relative;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 40px;
+  gap: 12px;
   overflow: hidden;
   padding: 64px;
   border-radius: 28px;
   background-color: var(--color-olive);
+
+  > * {
+    position: relative;
+  }
 
   &::before {
     content: "";
@@ -23,9 +27,7 @@
   }
 
   @include tablet {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 28px;
+    grid-template-columns: 1fr;
     padding: 36px 24px;
     border-radius: 22px;
 
@@ -39,7 +41,12 @@
   }
 
   .copy {
-    position: relative;
+    margin-right: calc(40px - 12px);
+
+    @include tablet {
+      margin-right: 0;
+      margin-bottom: calc(28px - 12px);
+    }
 
     .title {
       color: var(--color-text-on-dark);
@@ -56,21 +63,6 @@
       @include tablet {
         max-width: none;
         font-size: var(--text-body);
-      }
-    }
-  }
-
-  .actions {
-    position: relative;
-    display: flex;
-    flex-shrink: 0;
-    gap: 12px;
-
-    @include tablet {
-      flex-direction: column;
-
-      .button {
-        width: 100%;
       }
     }
   }

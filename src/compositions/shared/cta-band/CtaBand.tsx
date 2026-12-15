@@ -20,24 +20,20 @@ export const CtaBand = () => {
 					valueType="lead"
 					styles={{ titleClass: classes.title, valueClass: classes.value }}
 				/>
-				<div className={classes.actions}>
-					<Button
-						type="solid"
-						color="dark"
-						size="big"
-						href={`${prefix}/contact`}
-						text={t.ctaBand.message}
-						className={classes.button}
-					/>
-					<Button
-						type="solid"
-						color="light"
-						size="big"
-						href={linkedInUrl}
-						text={t.ctaBand.linkedIn}
-						className={classes.button}
-					/>
-				</div>
+				<Button
+					type="solid"
+					color="dark"
+					size="big"
+					href={`${prefix}/contact`}
+					text={t.ctaBand.message}
+				/>
+				<Button
+					type="solid"
+					color="light"
+					size="big"
+					href={linkedInUrl}
+					text={t.ctaBand.linkedIn}
+				/>
 			</div>
 		</Section>
 	);
