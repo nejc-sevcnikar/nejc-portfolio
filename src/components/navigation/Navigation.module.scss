@@ -56,4 +56,49 @@
       }
     }
   }
+
+  .drawer {
+    top: 64px;
+    z-index: 9;
+    display: none;
+    flex-direction: column;
+    padding: 12px 20px 28px;
+    color: var(--color-text);
+
+    @include tablet {
+      display: flex;
+    }
+
+    .footer {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 28px;
+
+      .language {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .hire {
+        width: 100%;
+      }
+
+      .meta {
+        display: flex;
+        flex-direction: column;
+        margin-top: 16px;
+        color: var(--color-text-muted);
+      }
+    }
+
+    .active {
+      color: var(--color-olive);
+
+      &::after {
+        opacity: 1;
+      }
+    }
+  }
 }

@@ -8,6 +8,9 @@ export const en = {
 	},
 	hireMe: "Hire me",
 	openMenu: "Open menu",
+	closeMenu: "Close menu",
+	language: "Language",
+	location: "Maribor, Slovenia · CET",
 	pages: {
 		home: "Home",
 		about: "About",

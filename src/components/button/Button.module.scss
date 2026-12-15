@@ -123,4 +123,29 @@
     background-color: transparent;
     color: var(--color-text-body);
   }
+
+  &.menu {
+    @include h3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 16px 0;
+    border-width: 0 0 1px;
+    border-radius: 0;
+    border-color: var(--color-border-strong);
+    background-color: transparent;
+    color: var(--color-text);
+
+    &::after {
+      content: "";
+      display: block;
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--color-olive);
+      opacity: 0;
+    }
+  }
 }
