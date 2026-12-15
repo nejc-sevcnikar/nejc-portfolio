@@ -33,7 +33,6 @@ export const HomeProjects = () => {
 					{selectedProjects.map((project) => (
 						<ProjectCard
 							key={project.id}
-							className={classes.card}
 							image={project.image}
 							title={project.name}
 							description={
