@@ -1,5 +1,6 @@
 import { Button } from "@/components/button/Button";
 import { Section } from "@/components/section/Section";
+import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { linkedInUrl } from "@/data/contact";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./CtaBand.module.scss";
@@ -11,10 +12,11 @@ export const CtaBand = () => {
 	return (
 		<Section>
 			<div className={classes.root}>
-				<div className={classes.copy}>
-					<h2 className={classes.heading}>{t.ctaBand.heading}</h2>
-					<p className={classes.text}>{t.ctaBand.text}</p>
-				</div>
+				<TitleAndValue
+					type="cta"
+					title={t.ctaBand.heading}
+					value={t.ctaBand.text}
+				/>
 				<div className={classes.actions}>
 					<Button
 						type="solid"

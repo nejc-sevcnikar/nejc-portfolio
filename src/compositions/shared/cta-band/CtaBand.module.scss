@@ -38,40 +38,6 @@
     }
   }
 
-  .copy {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-
-    .heading {
-      margin: 0;
-      font-size: var(--text-h2-xl);
-      font-weight: var(--weight-black);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      color: var(--color-text-on-dark);
-
-      @include tablet {
-        font-size: 31px;
-      }
-    }
-
-    .text {
-      max-width: 520px;
-      margin: 0;
-      font-size: 18px;
-      font-weight: var(--weight-regular);
-      line-height: var(--leading-body);
-      color: #e4e7d6;
-
-      @include tablet {
-        max-width: none;
-        font-size: var(--text-body);
-      }
-    }
-  }
-
   .actions {
     position: relative;
     display: flex;
