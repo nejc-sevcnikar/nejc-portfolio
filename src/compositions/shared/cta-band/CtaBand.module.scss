@@ -38,6 +38,28 @@
     }
   }
 
+  .copy {
+    position: relative;
+
+    .title {
+      color: var(--color-text-on-dark);
+
+      @include tablet {
+        font-size: 31px;
+      }
+    }
+
+    .value {
+      max-width: 520px;
+      color: #e4e7d6;
+
+      @include tablet {
+        max-width: none;
+        font-size: var(--text-body);
+      }
+    }
+  }
+
   .actions {
     position: relative;
     display: flex;

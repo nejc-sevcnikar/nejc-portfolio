@@ -13,9 +13,12 @@ export const CtaBand = () => {
 		<Section>
 			<div className={classes.root}>
 				<TitleAndValue
-					type="cta"
+					className={classes.copy}
 					title={t.ctaBand.heading}
+					titleType="h2-xl"
 					value={t.ctaBand.text}
+					valueType="lead"
+					styles={{ titleClass: classes.title, valueClass: classes.value }}
 				/>
 				<div className={classes.actions}>
 					<Button
