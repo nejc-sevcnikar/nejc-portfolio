@@ -10,6 +10,9 @@ export const sl: Translations = {
 	},
 	hireMe: "Najemi me",
 	openMenu: "Odpri meni",
+	closeMenu: "Zapri meni",
+	language: "Jezik",
+	location: "Maribor, Slovenija · CET",
 	pages: {
 		home: "Domov",
 		about: "O meni",

@@ -1,8 +1,15 @@
 import classNames from "classnames";
 import type { MouseEventHandler, ReactNode } from "react";
+import { Text } from "../text/Text";
 import classes from "./Button.module.scss";
 
-export type ButtonType = "solid" | "outlined" | "link" | "icon" | "nav";
+export type ButtonType =
+	| "solid"
+	| "outlined"
+	| "link"
+	| "icon"
+	| "nav"
+	| "menu";
 export type ButtonColor = "primary" | "dark" | "light";
 export type ButtonSize = "big" | "small";
 
@@ -50,7 +57,7 @@ export const Button = ({
 			)}
 		>
 			{leadIcon}
-			{text}
+			{type === "menu" ? <Text type="h3">{text}</Text> : text}
 			{children}
 			{trailingIcon}
 		</Component>
