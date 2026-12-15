@@ -1,6 +1,5 @@
 import classNames from "classnames";
 import type { MouseEventHandler, ReactNode } from "react";
-import { Text } from "../text/Text";
 import classes from "./Button.module.scss";
 
 export type ButtonType =
@@ -57,7 +56,7 @@ export const Button = ({
 			)}
 		>
 			{leadIcon}
-			{type === "menu" ? <Text type="h3">{text}</Text> : text}
+			{text}
 			{children}
 			{trailingIcon}
 		</Component>
