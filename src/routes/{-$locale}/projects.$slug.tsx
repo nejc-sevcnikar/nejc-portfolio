@@ -7,7 +7,7 @@ import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 
 export const Route = createFileRoute("/{-$locale}/projects/$slug")({
 	loader: ({ params }) => {
-		const project = projects.find((item) => item.slug === params.slug);
+		const project = projects.find((item) => item.id === params.slug);
 		if (!project) {
 			throw notFound();
 		}

@@ -12,9 +12,9 @@ const ProjectDetail = ({ project }: ProjectDetailProps) => {
 
 	return (
 		<div className={classes.root}>
-			<Text type="h1">{project.title[locale]}</Text>
-			<Text>{project.description[locale]}</Text>
-			<img src={project.image} alt={project.title[locale]} />
+			<Text type="h1">{project.name}</Text>
+			<Text>{project.summary[locale]}</Text>
+			<img src={project.image} alt={project.name} />
 		</div>
 	);
 };

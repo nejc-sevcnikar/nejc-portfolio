@@ -14,6 +14,13 @@ export const sl: Translations = {
 	language: "Jezik",
 	location: "Maribor, Slovenija · CET",
 	copyright: "© 2026 Nejc Sevčnikar · Maribor, Slovenija",
+	viewCaseStudy: "Oglej si študijo primera →",
+	categories: {
+		"Fintech & Web3": "Fintech in Web3",
+		Business: "Poslovno",
+		Edtech: "Izobraževalna tehnologija",
+		"Media & content": "Mediji in vsebina",
+	},
 	stats: {
 		years: "let profesionalnega frontend dela",
 		products: "izdelanih produktov in prototipov",
@@ -42,6 +49,11 @@ export const sl: Translations = {
 			getInTouch: "Stopi v stik",
 			photoValue: "5+ let",
 			photoLabel: "razvoja produkcijskih frontendov",
+		},
+		projects: {
+			eyebrow: "Izbrano delo",
+			title: "Projekti, ki sem jih zgradil.",
+			allProjects: "Vseh 10 projektov →",
 		},
 	},
 	projectNotFound: "Projekt ni bil najden",

@@ -12,6 +12,13 @@ export const en = {
 	language: "Language",
 	location: "Maribor, Slovenia · CET",
 	copyright: "© 2026 Nejc Sevčnikar · Maribor, Slovenia",
+	viewCaseStudy: "View case study →",
+	categories: {
+		"Fintech & Web3": "Fintech & Web3",
+		Business: "Business",
+		Edtech: "Edtech",
+		"Media & content": "Media & content",
+	},
 	stats: {
 		years: "years of professional frontend work",
 		products: "products and prototypes built",
@@ -40,6 +47,11 @@ export const en = {
 			getInTouch: "Get in touch",
 			photoValue: "5+ yrs",
 			photoLabel: "shipping production frontends",
+		},
+		projects: {
+			eyebrow: "Selected work",
+			title: "Projects I've built.",
+			allProjects: "All 10 projects →",
 		},
 	},
 	projectNotFound: "Project not found",
