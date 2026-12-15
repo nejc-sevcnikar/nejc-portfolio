@@ -1,4 +1,5 @@
 @use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
 
 .root {
   position: relative;
@@ -52,7 +53,7 @@
       color: var(--color-text-on-dark);
 
       @include tablet {
-        font-size: 31px;
+        @include h2-sm;
       }
     }
 
@@ -62,7 +63,7 @@
 
       @include tablet {
         max-width: none;
-        font-size: var(--text-body);
+        @include body;
       }
     }
   }
