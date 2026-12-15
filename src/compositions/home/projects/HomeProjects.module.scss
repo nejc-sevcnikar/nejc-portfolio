@@ -1,0 +1,46 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  padding-block: 88px;
+
+  @include mobile {
+    padding-block: 56px;
+
+    &:is(.root) > div {
+      padding-inline: 20px;
+    }
+  }
+
+  .layout {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    @include mobile {
+      gap: 28px;
+    }
+
+    .cards {
+      display: flex;
+      gap: 24px;
+
+      .card {
+        flex: 1;
+        min-width: 0;
+      }
+
+      @include tablet {
+        flex-direction: column;
+
+        .card {
+          flex: none;
+          width: 100%;
+        }
+      }
+
+      @include mobile {
+        gap: 16px;
+      }
+    }
+  }
+}

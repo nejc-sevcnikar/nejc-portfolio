@@ -9,11 +9,6 @@ export type ProjectCategory =
 	| "Edtech"
 	| "Media & content";
 
-export interface ProjectCategoryLabel {
-	en: ProjectCategory;
-	sl: string;
-}
-
 export interface LocalizedList {
 	en: string[];
 	sl: string[];
@@ -29,17 +24,12 @@ export interface ProjectPeriod {
 	text?: LocalizedText;
 }
 
-export interface ProjectFigmaLink {
-	name: string;
-	url: string;
-}
-
 export interface Project {
 	id: string;
-	name: LocalizedText;
+	name: string;
 	featured: boolean;
 	company?: LocalizedText;
-	category: ProjectCategoryLabel;
+	category: ProjectCategory;
 	type?: LocalizedText;
 	role?: LocalizedText;
 	roleShort?: LocalizedText;
@@ -52,30 +42,9 @@ export interface Project {
 	highlights?: LocalizedList;
 	contributions?: ProjectContribution[];
 	apps?: LocalizedText[];
-	figma?: ProjectFigmaLink[];
 	image: string;
 	liveUrl?: string;
 }
-
-export const projectCategories: Record<ProjectCategory, ProjectCategoryLabel> =
-	{
-		"Fintech & Web3": {
-			en: "Fintech & Web3",
-			sl: "Fintech in Web3",
-		},
-		Business: {
-			en: "Business",
-			sl: "Poslovanje",
-		},
-		Edtech: {
-			en: "Edtech",
-			sl: "Edtech",
-		},
-		"Media & content": {
-			en: "Media & content",
-			sl: "Mediji in vsebine",
-		},
-	};
 
 const equaleyes: LocalizedText = {
 	en: "Equaleyes Solutions",
@@ -87,13 +56,10 @@ const projectImage = "https://picsum.photos/seed/project/768/400";
 export const projects: Project[] = [
 	{
 		id: "loyalty-stars",
-		name: {
-			en: "Loyalty Stars",
-			sl: "Loyalty Stars",
-		},
+		name: "Loyalty Stars",
 		featured: true,
 		company: equaleyes,
-		category: projectCategories["Fintech & Web3"],
+		category: "Fintech & Web3",
 		type: {
 			en: "Blockchain loyalty platform",
 			sl: "Platforma zvestobe na blockchainu",
@@ -197,27 +163,14 @@ export const projects: Project[] = [
 				sl: "Članska aplikacija (člani)",
 			},
 		],
-		figma: [
-			{
-				name: "LoyaltyStars End User",
-				url: "https://www.figma.com/design/PLYArHJPijLar0Xr4wY281",
-			},
-			{
-				name: "LoyaltyStars Admin",
-				url: "https://www.figma.com/design/H5442zq74HaTNQIaLAlHp2",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "affilystars",
-		name: {
-			en: "AffilyStars",
-			sl: "AffilyStars",
-		},
+		name: "AffilyStars",
 		featured: true,
 		company: equaleyes,
-		category: projectCategories.Business,
+		category: "Business",
 		type: {
 			en: "iGaming affiliate platform",
 			sl: "Partnerska platforma za iGaming",
@@ -273,13 +226,10 @@ export const projects: Project[] = [
 	},
 	{
 		id: "sideways",
-		name: {
-			en: "Sideways",
-			sl: "Sideways",
-		},
+		name: "Sideways",
 		featured: true,
 		company: equaleyes,
-		category: projectCategories.Edtech,
+		category: "Edtech",
 		type: {
 			en: "Employee learning platform",
 			sl: "Platforma za izobraževanje zaposlenih",
@@ -324,27 +274,14 @@ export const projects: Project[] = [
 				"Samostojno sem razvil frontend in sprejemal odločitve o implementaciji, vključno z interaktivnim neskončnim platnom s premikanjem, povečavo, vlečenjem in dinamično postavljenimi karticami.",
 			],
 		},
-		figma: [
-			{
-				name: "Sideways",
-				url: "https://www.figma.com/design/IjSIACqRSGaK8qprsWpCd7",
-			},
-			{
-				name: "Sideways Website",
-				url: "https://www.figma.com/design/L2BxbyktPaE29QSJHdPUcZ",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "cbdc",
-		name: {
-			en: "CBDC Dashboard",
-			sl: "CBDC Dashboard",
-		},
+		name: "CBDC Dashboard",
 		featured: true,
 		company: equaleyes,
-		category: projectCategories["Fintech & Web3"],
+		category: "Fintech & Web3",
 		type: {
 			en: "Central bank digital currency",
 			sl: "Digitalna valuta centralne banke",
@@ -382,27 +319,14 @@ export const projects: Project[] = [
 				"Edini frontend razvijalec: vmesniki za izdajo digitalne valute in dodeljevanje sredstev denarnicam, povezani z zalednimi API-ji.",
 			],
 		},
-		figma: [
-			{
-				name: "CBDC",
-				url: "https://www.figma.com/design/XpjPfW71ulkvxn0diBgPRr",
-			},
-			{
-				name: "Identity CBDC Demo",
-				url: "https://www.figma.com/design/P8q5NK1CjwxdbCXXjomehs",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "alert-key-generator",
-		name: {
-			en: "Alert Key Generator",
-			sl: "Alert Key Generator",
-		},
+		name: "Alert Key Generator",
 		featured: true,
 		company: equaleyes,
-		category: projectCategories["Fintech & Web3"],
+		category: "Fintech & Web3",
 		type: {
 			en: "Blockchain governance",
 			sl: "Upravljanje blockchain omrežja",
@@ -447,23 +371,14 @@ export const projects: Project[] = [
 				"Edini frontend razvijalec: postopki za zahtevke za opozorila za administratorje in preverjevalce ter upravljanje uporabnikov in vlog.",
 			],
 		},
-		figma: [
-			{
-				name: "AKG",
-				url: "https://www.figma.com/design/Q2mRoY0Il5aMewG0sJDXWo",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "libraro",
-		name: {
-			en: "Libraro",
-			sl: "Libraro",
-		},
+		name: "Libraro",
 		featured: false,
 		company: equaleyes,
-		category: projectCategories["Media & content"],
+		category: "Media & content",
 		role: {
 			en: "Frontend Developer",
 			sl: "Frontend razvijalec",
@@ -489,23 +404,14 @@ export const projects: Project[] = [
 			en: "A literary platform connecting readers, writers and publishing partners through manuscript discovery, publishing and reading experiences.",
 			sl: "Literarna platforma, ki povezuje bralce, pisce in založniške partnerje prek odkrivanja rokopisov, objavljanja in bralne izkušnje.",
 		},
-		figma: [
-			{
-				name: "Libraro",
-				url: "https://www.figma.com/design/6Ii9q9WmG3indbh6SO4SAa",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "e-cash",
-		name: {
-			en: "e-Cash",
-			sl: "e-Cash",
-		},
+		name: "e-Cash",
 		featured: false,
 		company: equaleyes,
-		category: projectCategories["Fintech & Web3"],
+		category: "Fintech & Web3",
 		role: {
 			en: "Frontend Developer",
 			sl: "Frontend razvijalec",
@@ -527,13 +433,10 @@ export const projects: Project[] = [
 	},
 	{
 		id: "red-pill",
-		name: {
-			en: "Red Pill",
-			sl: "Red Pill",
-		},
+		name: "Red Pill",
 		featured: false,
 		company: equaleyes,
-		category: projectCategories.Edtech,
+		category: "Edtech",
 		role: {
 			en: "Frontend Developer",
 			sl: "Frontend razvijalec",
@@ -555,13 +458,10 @@ export const projects: Project[] = [
 	},
 	{
 		id: "blare",
-		name: {
-			en: "Blare",
-			sl: "Blare",
-		},
+		name: "Blare",
 		featured: false,
 		company: equaleyes,
-		category: projectCategories["Media & content"],
+		category: "Media & content",
 		role: {
 			en: "Frontend Developer",
 			sl: "Frontend razvijalec",
@@ -579,23 +479,14 @@ export const projects: Project[] = [
 			en: "An experimental pay-per-listen music streaming application exploring an alternative approach to digital music consumption.",
 			sl: "Eksperimentalna aplikacija za pretakanje glasbe s plačilom na poslušanje, ki raziskuje drugačen pristop k digitalni porabi glasbe.",
 		},
-		figma: [
-			{
-				name: "Blare",
-				url: "https://www.figma.com/design/KQKXyChOZqJy5A3x5gAYsT",
-			},
-		],
 		image: projectImage,
 	},
 	{
 		id: "distrument",
-		name: {
-			en: "Distrument",
-			sl: "Distrument",
-		},
+		name: "Distrument",
 		featured: false,
 		company: equaleyes,
-		category: projectCategories["Fintech & Web3"],
+		category: "Fintech & Web3",
 		role: {
 			en: "Frontend Developer",
 			sl: "Frontend razvijalec",
