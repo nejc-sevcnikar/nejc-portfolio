@@ -1,6 +1,7 @@
 import classNames from "classnames";
 import type { CSSProperties, ReactNode } from "react";
 import { Navigation } from "@/components/navigation/Navigation";
+import Footer from "@/compositions/shared/footer/Footer";
 import classes from "./BasicLayout.module.scss";
 
 export interface BasicLayoutProps {
@@ -18,6 +19,7 @@ export const BasicLayout = ({
 		<div className={classNames(classes.root, className)} style={styles}>
 			<Navigation />
 			<main className={classes.main}>{children}</main>
+			<Footer />
 		</div>
 	);
 };

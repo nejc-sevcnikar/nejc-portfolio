@@ -13,6 +13,7 @@ export const sl: Translations = {
 	closeMenu: "Zapri meni",
 	language: "Jezik",
 	location: "Maribor, Slovenija · CET",
+	copyright: "© 2026 Nejc Sevčnikar · Maribor, Slovenija",
 	pages: {
 		home: "Domov",
 		about: "O meni",
