@@ -1,7 +1,7 @@
 import { Button } from "@/components/button/Button";
 import { ProjectCard } from "@/components/project-card/ProjectCard";
 import { Section } from "@/components/section/Section";
-import { SectionHeading } from "@/components/section-heading/SectionHeading";
+import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { projects } from "@/data/projects";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./HomeProjects.module.scss";
@@ -15,20 +15,24 @@ export const HomeProjects = () => {
 	const prefix = locale === "sl" ? "/sl" : "";
 
 	return (
-		<Section backgroundColor="bg" className={classes.root}>
-			<div className={classes.layout}>
-				<SectionHeading
-					eyebrow={t.home.projects.eyebrow}
-					title={t.home.projects.title}
-					action={
-						<Button
-							type="link"
-							color="dark"
-							href={`${prefix}/projects`}
-							text={t.home.projects.allProjects}
-						/>
-					}
-				/>
+		<Section backgroundColor="bg">
+			<div className={classes.root}>
+				<div className={classes.heading}>
+					<TitleAndValue
+						title={t.home.projects.eyebrow}
+						titleType="eyebrow"
+						value={t.home.projects.title}
+						valueType="h2"
+						gap={14}
+						styles={{ titleClass: classes.eyebrow, valueClass: classes.title }}
+					/>
+					<Button
+						type="link"
+						color="dark"
+						href={`${prefix}/projects`}
+						text={t.home.projects.allProjects}
+					/>
+				</div>
 				<div className={classes.cards}>
 					{selectedProjects.map((project) => (
 						<ProjectCard
