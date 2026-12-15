@@ -1,0 +1,70 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+  padding: 64px;
+  border-radius: 28px;
+  background-color: var(--color-olive);
+
+  > * {
+    position: relative;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    right: -90px;
+    width: 360px;
+    height: 360px;
+    border: 56px solid rgb(255 255 255 / 6%);
+    border-radius: 50%;
+  }
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    padding: 36px 24px;
+    border-radius: 22px;
+
+    &::before {
+      top: auto;
+      bottom: -90px;
+      width: 240px;
+      height: 240px;
+      border-width: 40px;
+    }
+  }
+
+  .copy {
+    margin-right: calc(40px - 12px);
+
+    @include tablet {
+      margin-right: 0;
+      margin-bottom: calc(28px - 12px);
+    }
+
+    .title {
+      color: var(--color-text-on-dark);
+
+      @include tablet {
+        @include h2-sm;
+      }
+    }
+
+    .value {
+      max-width: 520px;
+      color: #e4e7d6;
+
+      @include tablet {
+        max-width: none;
+        @include body;
+      }
+    }
+  }
+}

@@ -3,11 +3,9 @@ import type { CSSProperties } from "react";
 import { Button } from "@/components/button/Button";
 import { Section } from "@/components/section/Section";
 import { Text } from "@/components/text/Text";
+import { email, linkedInUrl } from "@/data/contact";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./Footer.module.scss";
-
-const email = "nejc.sevcnikar.work@gmail.com";
-const linkedInUrl = "https://www.linkedin.com/in/";
 
 const links = [
 	{ href: `mailto:${email}`, text: email },
