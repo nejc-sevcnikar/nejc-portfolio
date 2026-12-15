@@ -1,5 +1,4 @@
 import classNames from "classnames";
-import type { CSSProperties } from "react";
 import { Section } from "@/components/section/Section";
 import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { useTranslation } from "@/hooks/useTranslation";
@@ -14,17 +13,15 @@ const stats = [
 
 export interface StatsProps {
 	className?: string;
-	styles?: CSSProperties;
 }
 
-const Stats = ({ className, styles }: StatsProps) => {
+const Stats = ({ className }: StatsProps) => {
 	const { t } = useTranslation();
 
 	return (
 		<Section
 			backgroundColor="surface-alt"
 			className={classNames(classes.root, className)}
-			styles={styles}
 		>
 			<div className={classes.row}>
 				{stats.map((stat) => (
