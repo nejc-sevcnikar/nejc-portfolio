@@ -18,10 +18,8 @@ export const Timeline = ({ items, className, styles }: TimelineProps) => {
 					key={isValidElement(item) && item.key != null ? item.key : index}
 					className={classNames(classes.item, styles?.itemClass)}
 				>
-					<div className={classes.rail}>
-						<div className={classes.dot} />
-						<div className={classes.line} />
-					</div>
+					<div className={classes.dot} />
+					<div className={classes.line} />
 					<div className={classes.content}>{item}</div>
 				</div>
 			))}

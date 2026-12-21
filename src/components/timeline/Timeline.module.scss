@@ -2,6 +2,7 @@
 
 .root {
   .item {
+    position: relative;
     display: grid;
     grid-template-columns: 16px 1fr;
     column-gap: 20px;
@@ -16,37 +17,34 @@
       padding-bottom: 0;
     }
 
-    .rail {
+    .dot {
       position: relative;
-      display: flex;
-      justify-content: center;
+      z-index: 1;
+      width: 16px;
+      height: 16px;
+      margin-top: 4px;
+      border-radius: 50%;
+      border: 2px solid var(--color-olive);
+      background-color: var(--color-bg);
+      box-sizing: border-box;
+      flex-shrink: 0;
 
-      .dot {
-        position: relative;
-        z-index: 1;
-        width: 16px;
-        height: 16px;
-        margin-top: 4px;
-        border-radius: 50%;
-        border: 2px solid var(--color-olive);
-        background-color: var(--color-bg);
-        box-sizing: border-box;
-        flex-shrink: 0;
-
-        @include mobile {
-          width: 14px;
-          height: 14px;
-        }
+      @include mobile {
+        width: 14px;
+        height: 14px;
       }
+    }
 
-      .line {
-        position: absolute;
-        top: 0;
-        bottom: -28px;
-        left: 50%;
-        width: 2px;
-        background-color: var(--color-border-strong);
-        transform: translateX(-50%);
+    .line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 7px;
+      width: 2px;
+      background-color: var(--color-border-strong);
+
+      @include mobile {
+        left: 6px;
       }
     }
 
@@ -54,21 +52,19 @@
       min-width: 0;
     }
 
-    &:first-child .rail {
-      .dot {
-        background-color: var(--color-olive);
-      }
+    &:first-child .dot {
+      background-color: var(--color-olive);
+    }
 
-      .line {
-        top: 12px;
+    &:first-child .line {
+      top: 12px;
 
-        @include mobile {
-          top: 11px;
-        }
+      @include mobile {
+        top: 11px;
       }
     }
 
-    &:last-child .rail .line {
+    &:last-child .line {
       bottom: 8px;
     }
   }
