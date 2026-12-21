@@ -1,3 +1,4 @@
+import CtaBand from "@/compositions/shared/cta-band/CtaBand";
 import { Hero } from "./hero/Hero";
 import HomeProjects from "./projects/HomeProjects";
 import Stats from "./stats/Stats";
@@ -9,6 +10,7 @@ const Home = () => {
 			<Hero />
 			<Stats />
 			<HomeProjects />
+			<CtaBand />
 		</>
 	);
 };
