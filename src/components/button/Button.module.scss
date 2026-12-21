@@ -43,12 +43,20 @@
     --button-color: var(--color-terracotta-strong);
     --button-contrast: var(--color-text-on-dark);
     --button-mix: var(--color-text);
+
+    &.nav:hover {
+      color: var(--color-terracotta-strong);
+    }
   }
 
   &.dark {
     --button-color: var(--color-text);
     --button-contrast: var(--color-text-on-dark);
     --button-mix: var(--color-text-on-dark);
+
+    &.link:hover {
+      color: var(--color-terracotta-strong);
+    }
   }
 
   &.light {
@@ -64,19 +72,35 @@
     color: var(--button-contrast);
 
     &:hover:not([disabled]) {
-      background-color: color-mix(in srgb, var(--button-color) 88%, var(--button-mix));
-      border-color: color-mix(in srgb, var(--button-color) 88%, var(--button-mix));
+      background-color: color-mix(
+        in srgb,
+        var(--button-color) 88%,
+        var(--button-mix)
+      );
+      border-color: color-mix(
+        in srgb,
+        var(--button-color) 88%,
+        var(--button-mix)
+      );
     }
 
     &:active:not([disabled]) {
-      background-color: color-mix(in srgb, var(--button-color) 76%, var(--button-mix));
-      border-color: color-mix(in srgb, var(--button-color) 76%, var(--button-mix));
+      background-color: color-mix(
+        in srgb,
+        var(--button-color) 76%,
+        var(--button-mix)
+      );
+      border-color: color-mix(
+        in srgb,
+        var(--button-color) 76%,
+        var(--button-mix)
+      );
     }
   }
 
   &.outlined,
   &.link {
-    background-color: transparent;
+    background-color: transparent !important;
     color: var(--button-color);
 
     &:hover:not([disabled]) {
@@ -84,7 +108,11 @@
     }
 
     &:active:not([disabled]) {
-      background-color: color-mix(in srgb, var(--button-color) 16%, transparent);
+      background-color: color-mix(
+        in srgb,
+        var(--button-color) 16%,
+        transparent
+      );
     }
   }
 
@@ -98,6 +126,10 @@
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
+
+    // &:hover {
+    //   background-color: transparent !important;
+    // }
   }
 
   &.icon {
