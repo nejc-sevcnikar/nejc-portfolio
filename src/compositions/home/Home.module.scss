@@ -1,10 +1,5 @@
 @use "@/styles/breakpoints" as *;
 
-.toolkitExperienceSection {
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
-}
-
 .toolkitExperience {
   display: grid;
   grid-template-columns: 1fr 1fr;
