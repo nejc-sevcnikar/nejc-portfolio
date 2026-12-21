@@ -62,6 +62,25 @@ export const en = {
 				uiAndQuality: "UI & quality",
 			},
 		},
+		experience: {
+			eyebrow: "Experience",
+			title: "Where I've worked",
+			fullExperience: "Full experience →",
+			items: {
+				current: {
+					period: "Oct 2021 – Present",
+					role: "Frontend Developer",
+				},
+				student: {
+					period: "2020 – 2021",
+					role: "Frontend Developer (Student)",
+				},
+				intern: {
+					period: "2020",
+					role: "QA Automation Engineer (Intern)",
+				},
+			},
+		},
 	},
 	projectNotFound: "Project not found",
 };

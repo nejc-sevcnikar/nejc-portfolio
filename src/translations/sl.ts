@@ -64,6 +64,25 @@ export const sl: Translations = {
 				uiAndQuality: "UI in kakovost",
 			},
 		},
+		experience: {
+			eyebrow: "Izkušnje",
+			title: "Kje sem delal",
+			fullExperience: "Vse izkušnje →",
+			items: {
+				current: {
+					period: "Okt 2021 – danes",
+					role: "Frontend razvijalec",
+				},
+				student: {
+					period: "2020 – 2021",
+					role: "Frontend razvijalec (študent)",
+				},
+				intern: {
+					period: "2020",
+					role: "QA inženir za avtomatizacijo (praksa)",
+				},
+			},
+		},
 	},
 	projectNotFound: "Projekt ni bil najden",
 };

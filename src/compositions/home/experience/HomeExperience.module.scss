@@ -1,0 +1,45 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  .heading {
+    margin-bottom: 4px;
+
+    .eyebrow {
+      color: var(--color-terracotta-strong);
+    }
+
+    .title {
+      color: var(--color-text);
+
+      @include mobile {
+        @include h2-sm;
+      }
+
+      .accent {
+        color: var(--color-olive);
+      }
+    }
+  }
+
+  .period {
+    color: var(--color-terracotta-strong);
+    font-weight: var(--weight-bold);
+  }
+
+  .role {
+    color: var(--color-text);
+  }
+
+  .company {
+    color: var(--color-text-muted);
+  }
+
+  .link {
+    align-self: flex-start;
+  }
+}
