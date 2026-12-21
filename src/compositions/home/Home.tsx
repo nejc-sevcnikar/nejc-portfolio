@@ -1,5 +1,6 @@
 import { Section } from "@/components/section/Section";
 import CtaBand from "@/compositions/shared/cta-band/CtaBand";
+import HomeExperience from "./experience/HomeExperience";
 import classes from "./Home.module.scss";
 import { Hero } from "./hero/Hero";
 import HomeProjects from "./projects/HomeProjects";
@@ -14,10 +15,10 @@ const Home = () => {
 			<HomeProjects />
 			<Section
 				backgroundColor="surface-alt"
-				className={classes.toolkitExperienceSection}
 				styles={{ innerClass: classes.toolkitExperience }}
 			>
 				<HomeToolkit />
+				<HomeExperience />
 			</Section>
 			<CtaBand />
 		</>

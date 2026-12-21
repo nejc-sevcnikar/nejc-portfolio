@@ -1,0 +1,71 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  .item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 16px 1fr;
+    column-gap: 20px;
+    padding-bottom: 28px;
+
+    @include mobile {
+      grid-template-columns: 14px 1fr;
+      column-gap: 14px;
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    .dot {
+      position: relative;
+      z-index: 1;
+      width: 16px;
+      height: 16px;
+      margin-top: 4px;
+      border-radius: 50%;
+      border: 2px solid var(--color-olive);
+      background-color: var(--color-bg);
+      box-sizing: border-box;
+      flex-shrink: 0;
+
+      @include mobile {
+        width: 14px;
+        height: 14px;
+      }
+    }
+
+    .line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 7px;
+      width: 2px;
+      background-color: var(--color-border-strong);
+
+      @include mobile {
+        left: 6px;
+      }
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    &:first-child .dot {
+      background-color: var(--color-olive);
+    }
+
+    &:first-child .line {
+      top: 12px;
+
+      @include mobile {
+        top: 11px;
+      }
+    }
+
+    &:last-child .line {
+      bottom: 8px;
+    }
+  }
+}
