@@ -9,5 +9,6 @@
   @include tablet {
     grid-template-columns: 1fr;
     gap: 56px;
+    justify-items: center;
   }
 }

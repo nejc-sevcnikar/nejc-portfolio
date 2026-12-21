@@ -6,8 +6,17 @@
   flex-direction: column;
   gap: 28px;
 
+  @include tablet {
+    width: 100%;
+    align-items: center;
+  }
+
   .heading {
     margin-bottom: 4px;
+
+    @include tablet {
+      text-align: center;
+    }
 
     .eyebrow {
       color: var(--color-terracotta-strong);
@@ -41,5 +50,9 @@
 
   .link {
     align-self: flex-start;
+
+    @include tablet {
+      align-self: center;
+    }
   }
 }

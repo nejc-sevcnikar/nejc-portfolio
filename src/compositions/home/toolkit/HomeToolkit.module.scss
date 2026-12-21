@@ -6,6 +6,12 @@
   flex-direction: column;
   gap: 32px;
 
+  @include tablet {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
   .eyebrow {
     color: var(--color-terracotta-strong);
   }
@@ -27,6 +33,11 @@
     flex-direction: column;
     gap: 24px;
 
+    @include tablet {
+      width: 100%;
+      align-items: center;
+    }
+
     .groupTitle {
       color: var(--color-text);
       font-weight: var(--weight-bold);
@@ -36,6 +47,10 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+
+      @include tablet {
+        justify-content: center;
+      }
 
       .chip {
         background-color: var(--color-bg);
