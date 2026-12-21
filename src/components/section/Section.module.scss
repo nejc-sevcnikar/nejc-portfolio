@@ -3,8 +3,13 @@
 .root {
   padding-block: 88px;
 
+  @include laptop {
+    padding-inline: 32px;
+  }
+
   @include tablet {
     padding-block: 56px;
+    padding-inline: 16px;
   }
 
   &.bg {
@@ -27,13 +32,5 @@
     width: 100%;
     max-width: 1200px;
     margin-inline: auto;
-
-    @include laptop {
-      padding-inline: 32px;
-    }
-
-    @include tablet {
-      padding-inline: 16px;
-    }
   }
 }
