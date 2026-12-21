@@ -55,6 +55,15 @@ export const sl: Translations = {
 			title: "Projekti, ki sem jih zgradil.",
 			allProjects: "Vseh 10 projektov →",
 		},
+		toolkit: {
+			eyebrow: "Orodja",
+			title: "S čim delam",
+			groups: {
+				frontend: "Frontend",
+				stateAndData: "Stanje in podatki",
+				uiAndQuality: "UI in kakovost",
+			},
+		},
 	},
 	projectNotFound: "Projekt ni bil najden",
 };

@@ -1,0 +1,13 @@
+@use "@/styles/breakpoints" as *;
+
+.toolkitExperience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}

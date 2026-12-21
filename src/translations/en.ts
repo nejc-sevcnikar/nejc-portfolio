@@ -53,6 +53,15 @@ export const en = {
 			title: "Projects I've built.",
 			allProjects: "All 10 projects →",
 		},
+		toolkit: {
+			eyebrow: "Toolkit",
+			title: "What I work with",
+			groups: {
+				frontend: "Frontend",
+				stateAndData: "State & data",
+				uiAndQuality: "UI & quality",
+			},
+		},
 	},
 	projectNotFound: "Project not found",
 };
