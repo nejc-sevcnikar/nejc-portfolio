@@ -39,37 +39,37 @@ export const ExperienceTimelineSidebar = () => {
 			<Timeline
 				className={classes.timeline}
 				items={timelineItems.map((item) => (
-					<div key={item.key} className={classes.entry}>
-						<TitleAndValue
-							title={t.experience.timeline.items[item.key].period}
-							titleType="tag"
-							value={t.experience.timeline.items[item.key].role}
-							valueType="h3"
-							gap={0}
-							styles={{
-								titleClass: classes.period,
-								valueClass: classes.role,
-							}}
-						>
-							<Text type="small" className={classes.org}>
-								{t.experience.timeline.items[item.key].org}
-							</Text>
-							<div className={classes.bullets}>
-								{t.experience.timeline.items[item.key].bullets.map((bullet) => (
-									<Text key={bullet} type="small" className={classes.bullet}>
-										– {bullet}
-									</Text>
+					<TitleAndValue
+						key={item.key}
+						className={classes.entry}
+						title={t.experience.timeline.items[item.key].period}
+						titleType="tag"
+						value={t.experience.timeline.items[item.key].role}
+						valueType="h3"
+						gap={0}
+						styles={{
+							titleClass: classes.period,
+							valueClass: classes.role,
+						}}
+					>
+						<Text type="small" className={classes.org}>
+							{t.experience.timeline.items[item.key].org}
+						</Text>
+						<div className={classes.bullets}>
+							{t.experience.timeline.items[item.key].bullets.map((bullet) => (
+								<Text key={bullet} type="small" className={classes.bullet}>
+									– {bullet}
+								</Text>
+							))}
+						</div>
+						{item.tags.length ? (
+							<div className={classes.tags}>
+								{item.tags.map((tag) => (
+									<Chip key={tag} color="natural" text={tag} />
 								))}
 							</div>
-							{item.tags.length ? (
-								<div className={classes.tags}>
-									{item.tags.map((tag) => (
-										<Chip key={tag} color="natural" text={tag} />
-									))}
-								</div>
-							) : null}
-						</TitleAndValue>
-					</div>
+						) : null}
+					</TitleAndValue>
 				))}
 			/>
 			<aside className={classes.sidebar}>
@@ -82,7 +82,7 @@ export const ExperienceTimelineSidebar = () => {
 							<TitleAndValue
 								key={item.key}
 								title={t.experience.sidebar.items[item.key].title}
-								titleType="card"
+								titleType="h3"
 								value={t.experience.sidebar.items[item.key].description}
 								valueType="small"
 								gap={4}
