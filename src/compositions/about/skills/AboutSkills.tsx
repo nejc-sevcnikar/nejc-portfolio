@@ -1,7 +1,7 @@
 import { Section } from "@/components/section/Section";
+import { EducationCard } from "@/compositions/shared/education-card/EducationCard";
 import classes from "./AboutSkills.module.scss";
 import { CvCard } from "./cv/CvCard";
-import { EducationCard } from "./education/EducationCard";
 import { TechnicalToolkit } from "./technical-toolkit/TechnicalToolkit";
 
 export const AboutSkills = () => {

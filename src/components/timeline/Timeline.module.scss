@@ -5,12 +5,13 @@
     position: relative;
     display: grid;
     grid-template-columns: 16px 1fr;
-    column-gap: 20px;
-    padding-bottom: 28px;
+    column-gap: var(--timeline-column-gap, 20px);
+    padding-bottom: var(--timeline-item-padding, 28px);
 
     @include mobile {
       grid-template-columns: 14px 1fr;
-      column-gap: 14px;
+      column-gap: var(--timeline-column-gap-mobile, 14px);
+      padding-bottom: var(--timeline-item-padding-mobile, 28px);
     }
 
     &:last-child {
