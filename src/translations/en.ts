@@ -63,6 +63,32 @@ export const en = {
 				},
 			},
 		},
+		values: {
+			eyebrow: "How I work",
+			title: "What I care about.",
+			items: {
+				cleanCode: {
+					title: "Clean code",
+					description:
+						"Readable, predictable code that the next developer can pick up without a tour.",
+				},
+				componentDriven: {
+					title: "Component-driven",
+					description:
+						"Reusable components, custom hooks and Atomic Design, documented in Storybook.",
+				},
+				separationOfConcerns: {
+					title: "Separation of concerns",
+					description:
+						"Data, state and UI kept apart, so features stay easy to change and test.",
+				},
+				ownership: {
+					title: "Ownership",
+					description:
+						"From initial setup to shipped feature, including guiding teammates along the way.",
+				},
+			},
+		},
 	},
 	home: {
 		hero: {
