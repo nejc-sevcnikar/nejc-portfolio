@@ -22,24 +22,26 @@ const Footer = ({ className, styles }: FooterProps) => {
 
 	return (
 		<footer className={classNames(classes.root, className)} style={styles}>
-			<Section backgroundColor="bg" className={classes.section}>
-				<div className={classes.row}>
-					<Text type="small" className={classes.copyright}>
-						{t.copyright}
-					</Text>
-					<div className={classes.links}>
-						{links.map((link) => (
-							<Button
-								key={link.href}
-								type="link"
-								color="dark"
-								size="small"
-								href={link.href}
-								text={link.text}
-								className={classes.link}
-							/>
-						))}
-					</div>
+			<Section
+				backgroundColor="bg"
+				className={classes.section}
+				styles={{ innerClass: classes.inner }}
+			>
+				<Text type="small" className={classes.copyright}>
+					{t.copyright}
+				</Text>
+				<div className={classes.links}>
+					{links.map((link) => (
+						<Button
+							key={link.href}
+							type="link"
+							color="dark"
+							size="small"
+							href={link.href}
+							text={link.text}
+							className={classes.link}
+						/>
+					))}
 				</div>
 			</Section>
 		</footer>
