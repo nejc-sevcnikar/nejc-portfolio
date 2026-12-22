@@ -89,6 +89,64 @@ export const en = {
 				},
 			},
 		},
+		skills: {
+			eyebrow: "Skills",
+			title: "Technical toolkit.",
+			items: {
+				frontend: {
+					title: "Frontend development",
+					description:
+						"React, Next.js, Angular, TypeScript, JavaScript, HTML5, CSS3, SCSS",
+				},
+				architecture: {
+					title: "Architecture",
+					description:
+						"Component-driven architecture, reusable components, custom hooks, Atomic Design",
+				},
+				stateForms: {
+					title: "State & forms",
+					description: "TanStack Query, Redux Toolkit, React Hook Form",
+				},
+				ui: {
+					title: "UI development",
+					description:
+						"Tailwind CSS, Bootstrap, Radix UI, Storybook, responsive design",
+				},
+				apis: {
+					title: "APIs & integration",
+					description:
+						"REST APIs, GraphQL, Axios, authentication, role-based access control",
+				},
+				testing: {
+					title: "Testing & collaboration",
+					description: "Playwright, Cypress, Git, GitHub, GitLab, code reviews",
+				},
+			},
+		},
+		education: {
+			eyebrow: "Education",
+			items: {
+				university: {
+					title: "B.Sc. Computer Science & Information Technologies",
+					description: "University of Maribor, FERI · 2017 – 2021",
+				},
+				highSchool: {
+					title: "Computer Technician",
+					description:
+						"Šolski center Velenje – Elektro in računalniška šola · 2013 – 2017",
+				},
+			},
+		},
+		cv: {
+			eyebrow: "Download CV",
+			title: "Prefer a PDF?",
+			subtitle: "Pick the version that suits you.",
+			items: {
+				international: "International CV (EN)",
+				slovenian: "Slovenski CV (SL)",
+				us: "US Resume",
+			},
+		},
 	},
 	home: {
 		hero: {
