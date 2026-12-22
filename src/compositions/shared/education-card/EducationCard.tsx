@@ -1,3 +1,4 @@
+import classNames from "classnames";
 import { Text } from "@/components/text/Text";
 import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { useTranslation } from "@/hooks/useTranslation";
@@ -5,11 +6,15 @@ import classes from "./EducationCard.module.scss";
 
 const educationItems = [{ key: "university" }, { key: "highSchool" }] as const;
 
-export const EducationCard = () => {
+export interface EducationCardProps {
+	className?: string;
+}
+
+export const EducationCard = ({ className }: EducationCardProps) => {
 	const { t } = useTranslation();
 
 	return (
-		<article className={classes.root}>
+		<article className={classNames(classes.root, className)}>
 			<Text type="eyebrow" className={classes.eyebrow}>
 				{t.about.education.eyebrow}
 			</Text>

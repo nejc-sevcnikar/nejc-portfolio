@@ -159,6 +159,77 @@ export const sl: Translations = {
 			lead: "Od pripravnika za avtomatizacijo testiranja do frontend razvijalca na področju fintecha, blockchaina in poslovnih aplikacij pri Equaleyes Solutions.",
 			downloadCv: "Prenesi življenjepis",
 		},
+		timeline: {
+			items: {
+				current: {
+					period: "Okt 2021 – danes",
+					role: "Frontend razvijalec",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenija",
+					bullets: [
+						"Razvijam in vzdržujem spletne aplikacije z React, Next.js, TypeScript in Angular.",
+						"Implementiram frontend funkcionalnosti in povezujem uporabniške vmesnike z REST API-ji.",
+						"Gradim ponovno uporabne komponente in vzdržljive frontend strukture v poslovnih in fintech aplikacijah.",
+						"Sodelujem z oblikovalci in razvijalci, sodelujem v tehničnih razpravah in izvajam preglede kode.",
+						"Prispevam k odzivnim spletnim aplikacijam in razvoju Progressive Web App (PWA).",
+					],
+				},
+				student: {
+					period: "Okt 2020 – Okt 2021",
+					role: "Frontend razvijalec (študentsko delo)",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenija",
+					bullets: [
+						"Razvil sem frontend učne platforme Sideways z Angular in TypeScript.",
+						"Implementiral sem vmesnike za izobraževalne vsebine, kvize in spremljanje napredka zaposlenih.",
+						"Povezal sem frontend komponente z zalednimi API-ji.",
+					],
+				},
+				intern: {
+					period: "Mar 2020 – Maj 2020",
+					role: "Inženir za avtomatizacijo testiranja (praksa)",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenija",
+					bullets: [
+						"Gradil in vzdrževal sem avtomatizirane teste za spletno bančno aplikacijo s Cypress in TypeScript.",
+						"Izvajal sem funkcionalno in regresijsko testiranje, analiziral rezultate in poročal o napakah.",
+					],
+				},
+				industrial: {
+					period: "Jul 2019 – Sep 2019",
+					role: "Pomočnik za konfiguracijo industrijskih sistemov",
+					org: "SMM Production Systems Ltd. · Maribor, Slovenija",
+					bullets: [
+						"Vnašal sem tehnične parametre iz načrtov industrijskih transportnih sistemov v specializirano programsko opremo za načrtovanje.",
+						"Pripravljal sem konfiguracijske podatke in podatke o komponentah za inženirsko delo in izvedbo.",
+					],
+				},
+				erasmus: {
+					period: "Mar 2016 – Apr 2016",
+					role: "Spletni razvijalec (praksa Erasmus+)",
+					org: "Richmoore & Anderson LTD · Hamrun, Malta",
+					bullets: [
+						"Sodeloval sem pri razvoju, implementaciji in testiranju spletnih ter mobilnih aplikacij.",
+						"Odpravljal sem napake in sodeloval z mednarodno, angleško govorečo razvojno ekipo.",
+					],
+				},
+			},
+		},
+		sidebar: {
+			eyebrow: "Na kratko",
+			seeProjects: "Poglej projekte",
+			items: {
+				years: {
+					title: "5+ let",
+					description: "profesionalnega frontend razvoja",
+				},
+				domains: {
+					title: "Fintech · Web3",
+					description: "ter poslovni, edtech in iGaming produkti",
+				},
+				reviews: {
+					title: "Pregledi",
+					description: "redni pregledi kode in tehnično usmerjanje",
+				},
+			},
+		},
 	},
 	home: {
 		hero: {

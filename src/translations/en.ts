@@ -156,6 +156,77 @@ export const en = {
 			lead: "From QA automation intern to frontend developer working on fintech, blockchain and business applications at Equaleyes Solutions.",
 			downloadCv: "Download CV",
 		},
+		timeline: {
+			items: {
+				current: {
+					period: "Oct 2021 – Present",
+					role: "Frontend Developer",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenia",
+					bullets: [
+						"Develop and maintain web applications using React, Next.js, TypeScript and Angular.",
+						"Implement frontend features and integrate user interfaces with REST APIs.",
+						"Build reusable components and maintainable frontend structures across business and fintech applications.",
+						"Collaborate with designers and developers, take part in technical discussions and conduct code reviews.",
+						"Contribute to responsive web applications and Progressive Web App (PWA) development.",
+					],
+				},
+				student: {
+					period: "Oct 2020 – Oct 2021",
+					role: "Frontend Developer (Student Employment)",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenia",
+					bullets: [
+						"Developed the Sideways learning platform frontend using Angular and TypeScript.",
+						"Implemented interfaces for educational content, quizzes and employee progress tracking.",
+						"Integrated frontend components with backend APIs.",
+					],
+				},
+				intern: {
+					period: "Mar 2020 – May 2020",
+					role: "QA Automation Engineer (Internship)",
+					org: "Equaleyes Solutions d.o.o. · Maribor, Slovenia",
+					bullets: [
+						"Built and maintained automated tests for a web banking application with Cypress and TypeScript.",
+						"Performed functional and regression testing, analysed results and reported defects.",
+					],
+				},
+				industrial: {
+					period: "Jul 2019 – Sep 2019",
+					role: "Industrial Systems Configuration Assistant",
+					org: "SMM Production Systems Ltd. · Maribor, Slovenia",
+					bullets: [
+						"Entered technical parameters from industrial conveyor-system designs into specialised planning software.",
+						"Prepared configuration and component data for engineering and implementation work.",
+					],
+				},
+				erasmus: {
+					period: "Mar 2016 – Apr 2016",
+					role: "Web Developer (Erasmus+ Internship)",
+					org: "Richmoore & Anderson LTD · Hamrun, Malta",
+					bullets: [
+						"Contributed to web and mobile application development, implementation and testing.",
+						"Debugged and collaborated with an international, English-speaking development team.",
+					],
+				},
+			},
+		},
+		sidebar: {
+			eyebrow: "In short",
+			seeProjects: "See the projects",
+			items: {
+				years: {
+					title: "5+ years",
+					description: "professional frontend development",
+				},
+				domains: {
+					title: "Fintech · Web3",
+					description: "plus business, edtech and iGaming products",
+				},
+				reviews: {
+					title: "Reviews",
+					description: "regular code reviews and technical guidance",
+				},
+			},
+		},
 	},
 	home: {
 		hero: {
