@@ -1,0 +1,35 @@
+.root {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+
+  .eyebrow {
+    color: var(--color-terracotta-strong);
+  }
+
+  .list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+
+    .item {
+      .itemTitle {
+        color: var(--color-text);
+        font-weight: 700;
+      }
+
+      .itemMeta {
+        color: var(--color-text-muted);
+      }
+    }
+
+    .item + .item {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--color-border);
+    }
+  }
+}

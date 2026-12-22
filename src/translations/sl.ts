@@ -91,6 +91,65 @@ export const sl: Translations = {
 				},
 			},
 		},
+		skills: {
+			eyebrow: "Veščine",
+			title: "Tehnična orodja.",
+			items: {
+				frontend: {
+					title: "Razvoj frontenda",
+					description:
+						"React, Next.js, Angular, TypeScript, JavaScript, HTML5, CSS3, SCSS",
+				},
+				architecture: {
+					title: "Arhitektura",
+					description:
+						"Komponentna arhitektura, ponovno uporabne komponente, lastni hooki, Atomic Design",
+				},
+				stateForms: {
+					title: "Stanje in obrazci",
+					description: "TanStack Query, Redux Toolkit, React Hook Form",
+				},
+				ui: {
+					title: "Razvoj UI",
+					description:
+						"Tailwind CSS, Bootstrap, Radix UI, Storybook, odzivno oblikovanje",
+				},
+				apis: {
+					title: "API-ji in integracija",
+					description:
+						"REST API-ji, GraphQL, Axios, avtentikacija, nadzor dostopa glede na vloge",
+				},
+				testing: {
+					title: "Testiranje in sodelovanje",
+					description:
+						"Playwright, Cypress, Git, GitHub, GitLab, pregledi kode",
+				},
+			},
+		},
+		education: {
+			eyebrow: "Izobrazba",
+			items: {
+				university: {
+					title: "Dipl. inž. računalništva in informacijskih tehnologij",
+					description: "Univerza v Mariboru, FERI · 2017 – 2021",
+				},
+				highSchool: {
+					title: "Tehnik računalništva",
+					description:
+						"Šolski center Velenje – Elektro in računalniška šola · 2013 – 2017",
+				},
+			},
+		},
+		cv: {
+			eyebrow: "Prenesi življenjepis",
+			title: "Raje PDF?",
+			subtitle: "Izberite različico, ki vam ustreza.",
+			items: {
+				international: "Mednarodni CV (EN)",
+				slovenian: "Slovenski CV (SL)",
+				us: "US Resume",
+			},
+		},
 	},
 	home: {
 		hero: {

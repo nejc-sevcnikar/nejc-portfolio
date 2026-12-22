@@ -1,0 +1,57 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  @include mobile {
+    gap: 28px;
+  }
+
+  .eyebrow {
+    color: var(--color-terracotta-strong);
+  }
+
+  .title {
+    color: var(--color-text);
+
+    @include mobile {
+      @include h2-sm;
+    }
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
+    row-gap: 44px;
+
+    @include tablet {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: 44px;
+    }
+
+    .item {
+      padding-top: 20px;
+      border-top: 2px solid var(--color-text);
+
+      @include mobile {
+        padding-top: 16px;
+      }
+
+      .itemTitle {
+        color: var(--color-text);
+      }
+
+      .itemText {
+        color: var(--color-text-body);
+      }
+    }
+  }
+}
