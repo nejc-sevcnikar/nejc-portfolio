@@ -228,6 +228,14 @@ export const en = {
 			},
 		},
 	},
+	projects: {
+		hero: {
+			eyebrow: "Projects",
+			titleStart: "Products I've helped ",
+			titleAccent: "bring to life.",
+			lead: "From blockchain loyalty programmes to central-bank dashboards and learning platforms, these are the frontends I've built or owned.",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Open to new frontend roles",
