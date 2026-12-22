@@ -1,0 +1,128 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  padding-block: 0;
+
+  .inner {
+    padding-top: 0;
+    padding-bottom: 0;
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+
+      @include mobile {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        gap: 12px;
+      }
+
+      .filterPill {
+        padding: 8px 16px;
+
+        @include mobile {
+          flex-shrink: 0;
+          min-height: 44px;
+        }
+
+        .count {
+          color: var(--color-text-muted);
+        }
+
+        &.active {
+          .count {
+            color: var(--color-olive-soft);
+          }
+        }
+      }
+    }
+
+    .selected {
+      margin-top: 48px;
+
+      @include mobile {
+        margin-top: 32px;
+      }
+
+      .selectedHeading {
+        color: var(--color-text);
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 24px;
+
+        @include tablet {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include mobile {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+    }
+
+    .additional {
+      margin-top: 88px;
+
+      &.additionalOnly {
+        margin-top: 48px;
+
+        @include mobile {
+          margin-top: 32px;
+        }
+      }
+
+      .eyebrow {
+        color: var(--color-terracotta-strong);
+      }
+
+      .additionalHeading {
+        color: var(--color-text);
+
+        @include mobile {
+          @include h2-sm;
+        }
+
+        .accent {
+          color: var(--color-olive);
+        }
+      }
+
+      .rows {
+        margin-top: 32px;
+
+        .row {
+          display: grid;
+          grid-template-columns: 1fr 4fr auto;
+          gap: 32px;
+          align-items: center;
+          padding-block: 24px;
+          border-bottom: 1px solid var(--color-border-strong);
+
+          @include mobile {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+            padding-block: 20px;
+          }
+
+          .name {
+            color: var(--color-text);
+          }
+
+          .description {
+            color: var(--color-text-body);
+          }
+        }
+      }
+    }
+  }
+}

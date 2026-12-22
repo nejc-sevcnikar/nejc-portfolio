@@ -235,6 +235,12 @@ export const en = {
 			titleAccent: "bring to life.",
 			lead: "From blockchain loyalty programmes to central-bank dashboards and learning platforms, these are the frontends I've built or owned.",
 		},
+		list: {
+			all: "All",
+			selected: "Selected projects",
+			additional: "Additional projects",
+			additionalTitle: "Prototypes and products I contributed to",
+		},
 	},
 	home: {
 		hero: {
