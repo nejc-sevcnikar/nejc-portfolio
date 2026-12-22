@@ -1,0 +1,40 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  padding-block: 0;
+
+  .inner {
+    padding-top: 80px;
+    padding-bottom: 48px;
+
+    @include mobile {
+      padding-top: 36px;
+      padding-bottom: 48px;
+    }
+
+    .copy {
+      display: flex;
+      flex-direction: column;
+      max-width: 820px;
+
+      .eyebrow {
+        color: var(--color-terracotta-strong);
+      }
+
+      .heading {
+        margin-top: 16px;
+        margin-bottom: 24px;
+        color: var(--color-text);
+
+        .accent {
+          color: var(--color-olive);
+        }
+      }
+
+      .lead {
+        max-width: 600px;
+        color: var(--color-text-body);
+      }
+    }
+  }
+}

@@ -231,6 +231,14 @@ export const sl: Translations = {
 			},
 		},
 	},
+	projects: {
+		hero: {
+			eyebrow: "Projekti",
+			titleStart: "Produkti, ki sem jih pomagal ",
+			titleAccent: "oživeti.",
+			lead: "Od blockchain programov zvestobe do nadzornih plošč centralnih bank in učnih platform, to so frontendi, ki sem jih zgradil ali za katere sem bil odgovoren.",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Odprt za nove frontend vloge",
