@@ -65,6 +65,32 @@ export const sl: Translations = {
 				},
 			},
 		},
+		values: {
+			eyebrow: "Kako delam",
+			title: "Kaj mi je pomembno.",
+			items: {
+				cleanCode: {
+					title: "Čista koda",
+					description:
+						"Berljiva in predvidljiva koda, ki jo naslednji razvijalec lahko prevzame brez uvajanja.",
+				},
+				componentDriven: {
+					title: "Komponentni pristop",
+					description:
+						"Ponovno uporabne komponente, lastni hooki in Atomic Design, dokumentirani v Storybooku.",
+				},
+				separationOfConcerns: {
+					title: "Ločevanje odgovornosti",
+					description:
+						"Podatki, stanje in uporabniški vmesnik ostanejo ločeni, zato je funkcionalnosti lažje spreminjati in testirati.",
+				},
+				ownership: {
+					title: "Odgovornost",
+					description:
+						"Od začetne postavitve do izdane funkcionalnosti, vključno z usmerjanjem sodelavcev skozi delo.",
+				},
+			},
+		},
 	},
 	home: {
 		hero: {

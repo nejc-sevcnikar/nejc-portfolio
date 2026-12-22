@@ -1,0 +1,41 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  .inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+    @include mobile {
+      gap: 28px;
+    }
+
+    .eyebrow {
+      color: var(--color-terracotta-strong);
+    }
+
+    .title {
+      color: var(--color-text);
+
+      @include mobile {
+        @include h2-sm;
+      }
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+
+      @include tablet {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include mobile {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+  }
+}
