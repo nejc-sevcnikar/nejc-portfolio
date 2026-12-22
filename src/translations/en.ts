@@ -148,6 +148,15 @@ export const en = {
 			},
 		},
 	},
+	experience: {
+		hero: {
+			eyebrow: "Experience",
+			titleStart: "Five years of shipping ",
+			titleAccent: "production frontends.",
+			lead: "From QA automation intern to frontend developer working on fintech, blockchain and business applications at Equaleyes Solutions.",
+			downloadCv: "Download CV",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Open to new frontend roles",

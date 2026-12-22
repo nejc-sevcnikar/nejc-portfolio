@@ -151,6 +151,15 @@ export const sl: Translations = {
 			},
 		},
 	},
+	experience: {
+		hero: {
+			eyebrow: "Izkušnje",
+			titleStart: "Pet let razvoja ",
+			titleAccent: "produkcijskih frontendov.",
+			lead: "Od pripravnika za avtomatizacijo testiranja do frontend razvijalca na področju fintecha, blockchaina in poslovnih aplikacij pri Equaleyes Solutions.",
+			downloadCv: "Prenesi življenjepis",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Odprt za nove frontend vloge",

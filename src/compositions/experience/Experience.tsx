@@ -1,15 +1,7 @@
-import { Text } from "@/components/text/Text";
-import { useTranslation } from "@/hooks/useTranslation";
-import "./Experience.module.scss";
+import { ExperienceHero } from "./hero/ExperienceHero";
 
-export interface ExperienceProps {
-	placeholder?: string;
-}
-
-const Experience = ({ placeholder }: ExperienceProps) => {
-	const { t } = useTranslation();
-
-	return <Text>{placeholder ?? t.pages.experience}</Text>;
+const Experience = () => {
+	return <ExperienceHero />;
 };
 
 export default Experience;
