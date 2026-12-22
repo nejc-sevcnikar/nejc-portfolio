@@ -38,6 +38,32 @@ export const en = {
 		projects: "Projects",
 		contact: "Contact",
 	},
+	about: {
+		intro: {
+			eyebrow: "About me",
+			title:
+				"Hi, I'm Nejc. I turn complex products into interfaces people can rely on.",
+			paragraph1:
+				"I'm a Frontend Engineer based in Maribor, Slovenia, specialising in React, Next.js and TypeScript. For more than five years I've been building complex web applications, setting up frontend architecture and developing reusable, maintainable component systems.",
+			paragraph2:
+				"I'm comfortable taking ownership of features and whole applications, contributing to technical decisions and working closely with designers and developers. I'm most interested in frontend architecture, UI engineering and building intuitive, reliable user interfaces.",
+			photoAlt: "Nejc",
+			meta: {
+				basedIn: {
+					label: "Based in",
+					value: "Maribor, Slovenia",
+				},
+				languages: {
+					label: "Languages",
+					value: "Slovenian (native) · English (C1)",
+				},
+				currently: {
+					label: "Currently",
+					value: "Open to new frontend roles",
+				},
+			},
+		},
+	},
 	home: {
 		hero: {
 			badge: "Open to new frontend roles",

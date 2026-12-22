@@ -40,6 +40,32 @@ export const sl: Translations = {
 		projects: "Projekti",
 		contact: "Kontakt",
 	},
+	about: {
+		intro: {
+			eyebrow: "O meni",
+			title:
+				"Živjo, sem Nejc. Kompleksne produkte spreminjam v vmesnike, na katere se ljudje lahko zanesejo.",
+			paragraph1:
+				"Sem frontend inženir iz Maribora, specializiran za React, Next.js in TypeScript. Več kot pet let gradim kompleksne spletne aplikacije, postavljam frontend arhitekturo in razvijam ponovno uporabne, vzdržljive sisteme komponent.",
+			paragraph2:
+				"Z veseljem prevzamem odgovornost za funkcionalnosti in celotne aplikacije, prispevam k tehničnim odločitvam ter tesno sodelujem z oblikovalci in razvijalci. Najbolj me zanimajo frontend arhitektura, UI inženiring ter gradnja intuitivnih, zanesljivih uporabniških vmesnikov.",
+			photoAlt: "Nejc",
+			meta: {
+				basedIn: {
+					label: "Lokacija",
+					value: "Maribor, Slovenija",
+				},
+				languages: {
+					label: "Jeziki",
+					value: "Slovenščina (materni) · Angleščina (C1)",
+				},
+				currently: {
+					label: "Trenutno",
+					value: "Odprt za nove frontend vloge",
+				},
+			},
+		},
+	},
 	home: {
 		hero: {
 			badge: "Odprt za nove frontend vloge",
