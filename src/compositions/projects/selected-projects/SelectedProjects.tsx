@@ -129,7 +129,11 @@ export const SelectedProjects = () => {
 								<Text type="body" className={classes.description}>
 									{project.summary[locale]}
 								</Text>
-								<Chip color="natural" text={t.categories[project.category]} />
+								<Chip
+									color="natural"
+									text={t.categories[project.category]}
+									className={classes.category}
+								/>
 							</div>
 						))}
 					</div>
