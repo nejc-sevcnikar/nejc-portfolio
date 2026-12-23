@@ -251,6 +251,18 @@ export const en = {
 			contributionsTitle: "My contribution",
 		},
 	},
+	contact: {
+		intro: {
+			eyebrow: "Contact",
+			titleStart: "Let's talk about ",
+			titleAccent: "your team.",
+			lead: "I'm open to frontend roles, on-site in Slovenia or remote. Send a message and I'll get back to you as soon as I can.",
+			emailLabel: "Email",
+			linkedInLabel: "LinkedIn",
+			locationLabel: "Location",
+			cvPrompt: "Need my CV?",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Open to new frontend roles",

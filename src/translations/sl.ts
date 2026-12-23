@@ -254,6 +254,18 @@ export const sl: Translations = {
 			contributionsTitle: "Moj prispevek",
 		},
 	},
+	contact: {
+		intro: {
+			eyebrow: "Kontakt",
+			titleStart: "Pogovorimo se o ",
+			titleAccent: "vaši ekipi.",
+			lead: "Odprt sem za frontend vloge, na lokaciji v Sloveniji ali na daljavo. Pošljite sporočilo in oglasim se vam, takoj ko bo mogoče.",
+			emailLabel: "E-pošta",
+			linkedInLabel: "LinkedIn",
+			locationLabel: "Lokacija",
+			cvPrompt: "Potrebujete moj CV?",
+		},
+	},
 	home: {
 		hero: {
 			badge: "Odprt za nove frontend vloge",
