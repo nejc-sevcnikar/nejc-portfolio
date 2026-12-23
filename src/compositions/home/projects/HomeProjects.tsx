@@ -6,9 +6,7 @@ import { projects } from "@/data/projects";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./HomeProjects.module.scss";
 
-const selectedProjects = projects
-	.filter((project) => project.featured)
-	.slice(0, 3);
+const selectedProjects = projects.slice(0, 3);
 
 export const HomeProjects = () => {
 	const { t, locale } = useTranslation();
@@ -38,12 +36,10 @@ export const HomeProjects = () => {
 						key={project.id}
 						image={project.image}
 						title={project.name}
-						description={
-							project.cardDescription?.[locale] ?? project.summary[locale]
-						}
+						description={project.summary[locale]}
 						category={t.categories[project.category]}
 						roleShort={project.roleShort?.[locale]}
-						tags={project.stack ?? []}
+						tags={project.stack}
 						href={`${prefix}/projects/${project.id}`}
 					/>
 				))}

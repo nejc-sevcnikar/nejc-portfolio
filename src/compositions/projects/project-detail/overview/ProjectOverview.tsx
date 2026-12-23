@@ -11,8 +11,6 @@ export interface ProjectOverviewProps {
 
 export const ProjectOverview = ({ project }: ProjectOverviewProps) => {
 	const { t, locale } = useTranslation();
-	const heading =
-		project.overviewTitle?.[locale] ?? project.type?.[locale] ?? project.name;
 
 	return (
 		<Section
@@ -23,13 +21,13 @@ export const ProjectOverview = ({ project }: ProjectOverviewProps) => {
 			<TitleAndValue
 				title={t.projects.detail.overview}
 				titleType="eyebrow"
-				value={heading}
+				value={project.overviewTitle[locale]}
 				valueType="h2"
 				gap={12}
 				styles={{ titleClass: classes.eyebrow, valueClass: classes.title }}
 			/>
 			<div className={classes.copy}>
-				{project.overview?.[locale].split("\n\n").map((paragraph) => (
+				{project.overview[locale].split("\n\n").map((paragraph) => (
 					<Text key={paragraph} type="body" className={classes.paragraph}>
 						{paragraph}
 					</Text>

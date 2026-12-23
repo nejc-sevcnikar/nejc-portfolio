@@ -12,10 +12,8 @@ const ProjectDetail = ({ project }: ProjectDetailProps) => {
 	return (
 		<>
 			<ProjectHero project={project} />
-			{project.overview ? <ProjectOverview project={project} /> : null}
-			{project.contributions?.length ? (
-				<ProjectContributions contributions={project.contributions} />
-			) : null}
+			<ProjectOverview project={project} />
+			<ProjectContributions contributions={project.contributions} />
 			<CtaBand />
 		</>
 	);
