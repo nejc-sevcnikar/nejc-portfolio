@@ -241,8 +241,6 @@ export const sl: Translations = {
 		list: {
 			all: "Vse",
 			selected: "Izbrani projekti",
-			additional: "Dodatni projekti",
-			additionalTitle: "Prototipi in produkti, pri katerih sem sodeloval",
 		},
 	},
 	home: {

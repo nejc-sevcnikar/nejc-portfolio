@@ -1,10 +1,8 @@
-import classNames from "classnames";
 import { useState } from "react";
-import { Chip } from "@/components/chip/Chip";
+import { FilterBar } from "@/components/filter-bar/FilterBar";
 import { ProjectCard } from "@/components/project-card/ProjectCard";
 import { Section } from "@/components/section/Section";
 import { Text } from "@/components/text/Text";
-import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { projects } from "@/data/projects";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./SelectedProjects.module.scss";
@@ -24,18 +22,11 @@ const categoryValues = {
 	"media-content": "Media & content",
 } as const;
 
-const selectedProjects = projects.filter((project) => project.featured);
-const additionalProjects = projects.filter((project) => !project.featured);
-
 export const SelectedProjects = () => {
 	const { t, locale } = useTranslation();
 	const prefix = locale === "sl" ? "/sl" : "";
 	const [filter, setFilter] = useState<(typeof categories)[number]>("all");
-	const filteredSelected = selectedProjects.filter(
-		(project) =>
-			filter === "all" || project.category === categoryValues[filter],
-	);
-	const filteredAdditional = additionalProjects.filter(
+	const filteredProjects = projects.filter(
 		(project) =>
 			filter === "all" || project.category === categoryValues[filter],
 	);
@@ -46,41 +37,29 @@ export const SelectedProjects = () => {
 			className={classes.root}
 			styles={{ innerClass: classes.inner }}
 		>
-			<div className={classes.filters}>
-				{categories.map((category) => (
-					<Chip
-						key={category}
-						color={filter === category ? "black" : "empty"}
-						onClick={() => setFilter(category)}
-						className={classNames(
-							classes.filterPill,
-							filter === category && classes.active,
-						)}
-					>
-						{category === "all"
+			<FilterBar
+				options={categories.map((category) => ({
+					value: category,
+					label:
+						category === "all"
 							? t.projects.list.all
-							: t.categories[categoryValues[category]]}
-						<span className={classes.count}>
-							{" "}
-							·{" "}
-							{
-								projects.filter(
-									(project) =>
-										category === "all" ||
-										project.category === categoryValues[category],
-								).length
-							}
-						</span>
-					</Chip>
-				))}
-			</div>
-			{filteredSelected.length ? (
+							: t.categories[categoryValues[category]],
+					count: projects.filter(
+						(project) =>
+							category === "all" ||
+							project.category === categoryValues[category],
+					).length,
+				}))}
+				value={filter}
+				onChange={setFilter}
+			/>
+			{filteredProjects.length ? (
 				<div className={classes.selected}>
 					<Text type="h3" className={classes.selectedHeading}>
 						{t.projects.list.selected}
 					</Text>
 					<div className={classes.cards}>
-						{filteredSelected.map((project) => (
+						{filteredProjects.map((project) => (
 							<ProjectCard
 								key={project.id}
 								image={project.image}
@@ -93,48 +72,6 @@ export const SelectedProjects = () => {
 								tags={project.stack ?? []}
 								href={`${prefix}/projects/${project.id}`}
 							/>
-						))}
-					</div>
-				</div>
-			) : null}
-			{filteredAdditional.length ? (
-				<div
-					className={classNames(
-						classes.additional,
-						!filteredSelected.length && classes.additionalOnly,
-					)}
-				>
-					<TitleAndValue
-						title={t.projects.list.additional}
-						titleType="eyebrow"
-						value={
-							<>
-								{t.projects.list.additionalTitle}
-								<span className={classes.accent}>.</span>
-							</>
-						}
-						valueType="h2"
-						gap={12}
-						styles={{
-							titleClass: classes.eyebrow,
-							valueClass: classes.additionalHeading,
-						}}
-					/>
-					<div className={classes.rows}>
-						{filteredAdditional.map((project) => (
-							<div key={project.id} className={classes.row}>
-								<Text type="card" className={classes.name}>
-									{project.name}
-								</Text>
-								<Text type="body" className={classes.description}>
-									{project.summary[locale]}
-								</Text>
-								<Chip
-									color="natural"
-									text={t.categories[project.category]}
-									className={classes.category}
-								/>
-							</div>
 						))}
 					</div>
 				</div>

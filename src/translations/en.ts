@@ -238,8 +238,6 @@ export const en = {
 		list: {
 			all: "All",
 			selected: "Selected projects",
-			additional: "Additional projects",
-			additionalTitle: "Prototypes and products I contributed to",
 		},
 	},
 	home: {
