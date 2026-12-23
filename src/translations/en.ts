@@ -246,6 +246,7 @@ export const en = {
 			team: "Team",
 			company: "Company",
 			stack: "Stack",
+			overview: "Overview",
 		},
 	},
 	home: {
