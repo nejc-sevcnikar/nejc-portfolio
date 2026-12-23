@@ -31,6 +31,9 @@ export const ContactForm = () => {
 
 	return (
 		<form ref={formRef} className={classes.root} onSubmit={handleSubmit}>
+			<button type="submit" hidden>
+				{t.contact.form.submit}
+			</button>
 			<Text type="h3" className={classes.title}>
 				{t.contact.form.title}
 			</Text>
