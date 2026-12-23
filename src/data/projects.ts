@@ -38,6 +38,7 @@ export interface Project {
 	stack?: string[];
 	summary: LocalizedText;
 	cardDescription?: LocalizedText;
+	overviewTitle?: LocalizedText;
 	overview?: LocalizedText;
 	highlights?: LocalizedList;
 	contributions?: ProjectContribution[];
@@ -85,9 +86,13 @@ export const projects: Project[] = [
 			en: "Blockchain-backed loyalty platform with a management app and a customer-facing membership app.",
 			sl: "Platforma za programe zvestobe na tehnologiji blockchain z upravljavsko aplikacijo in člansko aplikacijo za stranke.",
 		},
+		overviewTitle: {
+			en: "Two apps, three audiences, one design system",
+			sl: "Dve aplikaciji, tri skupine uporabnikov, en oblikovni sistem",
+		},
 		overview: {
-			en: "Loyalty Stars lets businesses run loyalty programmes on top of a blockchain. Administrators and programme managers configure and run programmes in the management app, while members use a separate membership app to follow their membership. I worked on it from the initial setup, helping shape the frontend architecture and building interfaces for all three user groups, while coordinating frontend work with a second developer.",
-			sl: "Loyalty Stars podjetjem omogoča izvajanje programov zvestobe na tehnologiji blockchain. Administratorji in vodje programov programe nastavijo in vodijo v upravljavski aplikaciji, člani pa v ločeni članski aplikaciji spremljajo svoje članstvo. Pri projektu sem sodeloval od začetne postavitve, pomagal sem oblikovati frontend arhitekturo in gradil vmesnike za vse tri skupine uporabnikov, frontend delo pa sem usklajeval z drugim razvijalcem.",
+			en: "Loyalty Stars lets businesses run loyalty programmes on top of a blockchain. Administrators and programme managers configure and run programmes in the management app, while members use a separate membership app to follow their membership.\n\nI worked on it from the initial setup, helping shape the frontend architecture and building interfaces for all three user groups, while coordinating frontend work with a second developer.",
+			sl: "Loyalty Stars podjetjem omogoča izvajanje programov zvestobe na tehnologiji blockchain. Administratorji in vodje programov programe nastavijo in vodijo v upravljavski aplikaciji, člani pa v ločeni članski aplikaciji spremljajo svoje članstvo.\n\nPri projektu sem sodeloval od začetne postavitve, pomagal sem oblikovati frontend arhitekturo in gradil vmesnike za vse tri skupine uporabnikov, frontend delo pa sem usklajeval z drugim razvijalcem.",
 		},
 		highlights: {
 			en: [

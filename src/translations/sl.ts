@@ -249,6 +249,7 @@ export const sl: Translations = {
 			team: "Ekipa",
 			company: "Podjetje",
 			stack: "Tehnologije",
+			overview: "Pregled",
 		},
 	},
 	home: {
