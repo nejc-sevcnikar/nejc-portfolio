@@ -1,4 +1,5 @@
 import type { Project } from "@/data/projects";
+import { ProjectContributions } from "./contributions/ProjectContributions";
 import { ProjectHero } from "./hero/ProjectHero";
 import { ProjectOverview } from "./overview/ProjectOverview";
 import classes from "./ProjectDetail.module.scss";
@@ -12,6 +13,9 @@ const ProjectDetail = ({ project }: ProjectDetailProps) => {
 		<div className={classes.root}>
 			<ProjectHero project={project} />
 			{project.overview ? <ProjectOverview project={project} /> : null}
+			{project.contributions?.length ? (
+				<ProjectContributions contributions={project.contributions} />
+			) : null}
 		</div>
 	);
 };
