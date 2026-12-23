@@ -23,12 +23,7 @@ export const ProjectOverview = ({ project }: ProjectOverviewProps) => {
 			<TitleAndValue
 				title={t.projects.detail.overview}
 				titleType="eyebrow"
-				value={
-					<>
-						{heading.endsWith(".") ? heading.slice(0, -1) : heading}
-						<span className={classes.accent}>.</span>
-					</>
-				}
+				value={heading}
 				valueType="h2"
 				gap={12}
 				styles={{ titleClass: classes.eyebrow, valueClass: classes.title }}
