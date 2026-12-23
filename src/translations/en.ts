@@ -262,6 +262,25 @@ export const en = {
 			locationLabel: "Location",
 			cvPrompt: "Need my CV?",
 		},
+		form: {
+			title: "Send a message",
+			name: "Name",
+			namePlaceholder: "Your name",
+			email: "Email",
+			emailPlaceholder: "you@company.com",
+			company: "Company (optional)",
+			companyPlaceholder: "Company name",
+			topic: "What's it about?",
+			topicOptions: {
+				"full-time": "Full-time role",
+				contract: "Contract / freelance",
+				other: "Something else",
+			},
+			message: "Message",
+			messagePlaceholder: "Tell me about the role and your team...",
+			note: "I usually reply within two working days.",
+			submit: "Send message",
+		},
 	},
 	home: {
 		hero: {

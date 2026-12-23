@@ -265,6 +265,25 @@ export const sl: Translations = {
 			locationLabel: "Lokacija",
 			cvPrompt: "Potrebujete moj CV?",
 		},
+		form: {
+			title: "Pošljite sporočilo",
+			name: "Ime",
+			namePlaceholder: "Vaše ime",
+			email: "E-pošta",
+			emailPlaceholder: "ime@podjetje.si",
+			company: "Podjetje (neobvezno)",
+			companyPlaceholder: "Ime podjetja",
+			topic: "Za kaj gre?",
+			topicOptions: {
+				"full-time": "Redna zaposlitev",
+				contract: "Pogodbeno / projektno delo",
+				other: "Nekaj drugega",
+			},
+			message: "Sporočilo",
+			messagePlaceholder: "Povejte mi o vlogi in vaši ekipi...",
+			note: "Običajno odgovorim v dveh delovnih dneh.",
+			submit: "Pošljite sporočilo",
+		},
 	},
 	home: {
 		hero: {
