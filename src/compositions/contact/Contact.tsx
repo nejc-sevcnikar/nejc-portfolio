@@ -1,15 +1,13 @@
-import { Text } from "@/components/text/Text";
-import { useTranslation } from "@/hooks/useTranslation";
-import "./Contact.module.scss";
+import { Section } from "@/components/section/Section";
+import classes from "./Contact.module.scss";
+import { ContactIntro } from "./intro/ContactIntro";
 
-export interface ContactProps {
-	placeholder?: string;
-}
-
-const Contact = ({ placeholder }: ContactProps) => {
-	const { t } = useTranslation();
-
-	return <Text>{placeholder ?? t.pages.contact}</Text>;
+const Contact = () => {
+	return (
+		<Section className={classes.root} styles={{ innerClass: classes.inner }}>
+			<ContactIntro />
+		</Section>
+	);
 };
 
 export default Contact;

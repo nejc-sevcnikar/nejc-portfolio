@@ -1,0 +1,67 @@
+@use "@/styles/breakpoints" as *;
+@use "@/styles/typography" as *;
+
+.root {
+  display: flex;
+  flex-direction: column;
+
+  .eyebrow {
+    color: var(--color-terracotta-strong);
+  }
+
+  .heading {
+    margin-top: 12px;
+    color: var(--color-text);
+
+    @include mobile {
+      @include h2;
+    }
+
+    .accent {
+      color: var(--color-olive);
+    }
+  }
+
+  .lead {
+    margin-top: 24px;
+    color: var(--color-text-body);
+
+    @include mobile {
+      @include body;
+    }
+  }
+
+  .rows {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 40px;
+
+    @include mobile {
+      margin-top: 28px;
+    }
+  }
+
+  .cv {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+
+    .cvPrompt {
+      color: var(--color-text-muted);
+    }
+
+    .cvItem {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .cvItem + .cvItem::before {
+      content: "·";
+      margin-right: 8px;
+      color: var(--color-text-muted);
+    }
+  }
+}
