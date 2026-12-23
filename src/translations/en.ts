@@ -247,6 +247,8 @@ export const en = {
 			company: "Company",
 			stack: "Stack",
 			overview: "Overview",
+			contributionsEyebrow: "What I did",
+			contributionsTitle: "My contribution",
 		},
 	},
 	home: {

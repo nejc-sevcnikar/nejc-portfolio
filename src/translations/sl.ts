@@ -250,6 +250,8 @@ export const sl: Translations = {
 			company: "Podjetje",
 			stack: "Tehnologije",
 			overview: "Pregled",
+			contributionsEyebrow: "Kaj sem naredil",
+			contributionsTitle: "Moj prispevek",
 		},
 	},
 	home: {
