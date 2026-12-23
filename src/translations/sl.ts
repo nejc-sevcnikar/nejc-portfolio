@@ -238,6 +238,10 @@ export const sl: Translations = {
 			titleAccent: "oživeti.",
 			lead: "Od blockchain programov zvestobe do nadzornih plošč centralnih bank in učnih platform, to so frontendi, ki sem jih zgradil ali za katere sem bil odgovoren.",
 		},
+		list: {
+			all: "Vse",
+			selected: "Izbrani projekti",
+		},
 	},
 	home: {
 		hero: {

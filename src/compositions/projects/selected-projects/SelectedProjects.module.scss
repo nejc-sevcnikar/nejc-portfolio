@@ -1,0 +1,38 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  padding-block: 0;
+
+  .inner {
+    padding-top: 0;
+    padding-bottom: 0;
+
+    .selected {
+      margin-top: 48px;
+
+      @include mobile {
+        margin-top: 32px;
+      }
+
+      .selectedHeading {
+        color: var(--color-text);
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 24px;
+
+        @include tablet {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include mobile {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+    }
+  }
+}
