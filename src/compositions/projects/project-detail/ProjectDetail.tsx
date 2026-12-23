@@ -1,6 +1,5 @@
-import { Text } from "@/components/text/Text";
 import type { Project } from "@/data/projects";
-import { useTranslation } from "@/hooks/useTranslation";
+import { ProjectHero } from "./hero/ProjectHero";
 import classes from "./ProjectDetail.module.scss";
 
 export interface ProjectDetailProps {
@@ -8,13 +7,9 @@ export interface ProjectDetailProps {
 }
 
 const ProjectDetail = ({ project }: ProjectDetailProps) => {
-	const { locale } = useTranslation();
-
 	return (
 		<div className={classes.root}>
-			<Text type="h1">{project.name}</Text>
-			<Text>{project.summary[locale]}</Text>
-			<img src={project.image} alt={project.name} />
+			<ProjectHero project={project} />
 		</div>
 	);
 };

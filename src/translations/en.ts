@@ -239,6 +239,14 @@ export const en = {
 			all: "All",
 			selected: "Selected projects",
 		},
+		detail: {
+			back: "All projects",
+			eyebrow: "Case study",
+			role: "Role",
+			team: "Team",
+			company: "Company",
+			stack: "Stack",
+		},
 	},
 	home: {
 		hero: {

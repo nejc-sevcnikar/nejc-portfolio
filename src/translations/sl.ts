@@ -242,6 +242,14 @@ export const sl: Translations = {
 			all: "Vse",
 			selected: "Izbrani projekti",
 		},
+		detail: {
+			back: "Vsi projekti",
+			eyebrow: "Študija primera",
+			role: "Vloga",
+			team: "Ekipa",
+			company: "Podjetje",
+			stack: "Tehnologije",
+		},
 	},
 	home: {
 		hero: {
