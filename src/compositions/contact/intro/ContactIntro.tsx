@@ -1,10 +1,9 @@
 import { Button } from "@/components/button/Button";
-import { IconBox } from "@/components/icon-box/IconBox";
+import { ContactRow } from "@/components/contact-row/ContactRow";
 import { LinkedInIcon } from "@/components/icons/LinkedInIcon";
 import { MailIcon } from "@/components/icons/MailIcon";
 import { PinIcon } from "@/components/icons/PinIcon";
 import { Text } from "@/components/text/Text";
-import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
 import { email, linkedInUrl } from "@/data/contact";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./ContactIntro.module.scss";
@@ -54,32 +53,18 @@ export const ContactIntro = () => {
 				{t.contact.intro.lead}
 			</Text>
 			<div className={classes.rows}>
-				{contactRows.map((row) => {
-					const Component = "href" in row ? "a" : "div";
-
-					return (
-						<Component
-							key={row.key}
-							href={"href" in row ? row.href : undefined}
-							target={"target" in row ? row.target : undefined}
-							rel={"rel" in row ? row.rel : undefined}
-							className={classes.row}
-						>
-							<IconBox color={row.color} icon={<row.Icon />} />
-							<TitleAndValue
-								title={t.contact.intro[row.labelKey]}
-								titleType="eyebrow"
-								value={"value" in row ? row.value : t.location}
-								valueType="ui"
-								gap={0}
-								styles={{
-									titleClass: classes.label,
-									valueClass: classes.value,
-								}}
-							/>
-						</Component>
-					);
-				})}
+				{contactRows.map((row) => (
+					<ContactRow
+						key={row.key}
+						icon={<row.Icon />}
+						iconColor={row.color}
+						title={t.contact.intro[row.labelKey]}
+						value={"value" in row ? row.value : t.location}
+						href={"href" in row ? row.href : undefined}
+						target={"target" in row ? row.target : undefined}
+						rel={"rel" in row ? row.rel : undefined}
+					/>
+				))}
 			</div>
 			<div className={classes.cv}>
 				<Text type="small" className={classes.cvPrompt}>
