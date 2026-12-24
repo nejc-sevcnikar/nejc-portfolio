@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import classNames from "classnames";
 import type { MouseEventHandler, ReactNode } from "react";
 import classes from "./Button.module.scss";
@@ -43,11 +44,17 @@ export const Button = ({
 	onClick,
 	disabled,
 }: ButtonProps) => {
-	const Component = href ? "a" : "button";
+	const Component =
+		href?.startsWith("/") && !href.startsWith("/cv/") && target !== "_blank"
+			? Link
+			: href
+				? "a"
+				: "button";
 
 	return (
 		<Component
-			href={href}
+			to={Component === Link ? href : undefined}
+			href={Component === Link ? undefined : href}
 			target={target}
 			rel={rel}
 			onClick={onClick}

@@ -332,4 +332,9 @@ export const sl: Translations = {
 		},
 	},
 	projectNotFound: "Projekt ni bil najden",
+	notFound: {
+		eyebrow: "404",
+		title: "Stran ni bila najdena",
+		lead: "Ta stran ne obstaja.",
+	},
 };
