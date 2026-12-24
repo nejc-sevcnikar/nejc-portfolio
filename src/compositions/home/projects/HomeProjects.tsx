@@ -34,7 +34,7 @@ export const HomeProjects = () => {
 				{selectedProjects.map((project) => (
 					<ProjectCard
 						key={project.id}
-						image={project.image}
+						image={project.cardImage}
 						title={project.name}
 						description={project.summary[locale]}
 						category={t.categories[project.category]}

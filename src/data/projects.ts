@@ -41,6 +41,7 @@ export interface Project {
 	highlights?: LocalizedList;
 	contributions: ProjectContribution[];
 	apps?: LocalizedText[];
+	cardImage: string;
 	image: string;
 }
 
@@ -167,7 +168,8 @@ export const projects: Project[] = [
 				sl: "Članska aplikacija (člani)",
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/loyalty-stars-card.webp",
+		image: "/projects/loyalty-stars-detail.webp",
 	},
 	{
 		id: "affilystars",
@@ -277,7 +279,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/affilystars-card.webp",
+		image: "/projects/affilystars-detail.webp",
 	},
 	{
 		id: "sideways",
@@ -370,7 +373,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/sideways-card.webp",
+		image: "/projects/sideways-detail.webp",
 	},
 	{
 		id: "cbdc",
@@ -456,7 +460,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/cbdc-card.webp",
+		image: "/projects/cbdc-detail.webp",
 	},
 	{
 		id: "alert-key-generator",
@@ -551,7 +556,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/alert-key-generator-card.webp",
+		image: "/projects/alert-key-generator-detail.webp",
 	},
 	{
 		id: "libraro",
@@ -619,7 +625,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/libraro-card.webp",
+		image: "/projects/libraro-detail.webp",
 	},
 	{
 		id: "e-cash",
@@ -679,6 +686,7 @@ export const projects: Project[] = [
 				},
 			},
 		],
+		cardImage: projectImage,
 		image: projectImage,
 	},
 	{
@@ -739,6 +747,7 @@ export const projects: Project[] = [
 				},
 			},
 		],
+		cardImage: projectImage,
 		image: projectImage,
 	},
 	{
@@ -799,7 +808,8 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/blare-card.webp",
+		image: "/projects/blare-detail.webp",
 	},
 	{
 		id: "distromint",
@@ -849,6 +859,7 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		image: projectImage,
+		cardImage: "/projects/distromint-card.webp",
+		image: "/projects/distromint-detail.webp",
 	},
 ];
