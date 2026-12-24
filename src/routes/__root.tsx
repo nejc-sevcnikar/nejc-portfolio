@@ -1,6 +1,7 @@
 import { createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
+import NotFound from "@/compositions/shared/not-found/NotFound";
 import { useTranslation } from "@/hooks/useTranslation";
-import NotFoundLayout from "@/layouts/not-found-layout/NotFoundLayout";
+import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 import { en } from "@/translations/en";
 import appCss from "../styles.css?url";
 
@@ -14,7 +15,6 @@ export const Route = createRootRoute({
 			{ property: "og:title", content: "Nejc Sevčnikar" },
 			{ property: "og:description", content: en.home.hero.lead },
 			{ property: "og:type", content: "website" },
-			{ property: "og:locale", content: "en_US" },
 			{ property: "og:site_name", content: "Nejc Sevčnikar" },
 			{ name: "twitter:card", content: "summary" },
 			{ name: "twitter:title", content: "Nejc Sevčnikar" },
@@ -31,7 +31,11 @@ export const Route = createRootRoute({
 		],
 	}),
 	shellComponent: RootDocument,
-	notFoundComponent: () => <NotFoundLayout />,
+	notFoundComponent: () => (
+		<BasicLayout>
+			<NotFound />
+		</BasicLayout>
+	),
 });
 
 function RootDocument({ children }: { children: React.ReactNode }) {

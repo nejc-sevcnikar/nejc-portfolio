@@ -1,5 +1,6 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import NotFoundLayout from "@/layouts/not-found-layout/NotFoundLayout";
+import NotFound from "@/compositions/shared/not-found/NotFound";
+import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
 import { translations } from "@/translations";
 
 export const Route = createFileRoute("/{-$locale}")({
@@ -28,5 +29,9 @@ export const Route = createFileRoute("/{-$locale}")({
 			],
 		};
 	},
-	notFoundComponent: () => <NotFoundLayout />,
+	notFoundComponent: () => (
+		<BasicLayout>
+			<NotFound />
+		</BasicLayout>
+	),
 });

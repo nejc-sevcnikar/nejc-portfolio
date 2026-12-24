@@ -1,8 +1,8 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import ProjectDetail from "@/compositions/projects/project-detail/ProjectDetail";
+import NotFound from "@/compositions/shared/not-found/NotFound";
 import { projects } from "@/data/projects";
 import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
-import NotFoundLayout from "@/layouts/not-found-layout/NotFoundLayout";
 import { translations } from "@/translations";
 
 export const Route = createFileRoute("/{-$locale}/projects/$slug")({
@@ -31,7 +31,11 @@ export const Route = createFileRoute("/{-$locale}/projects/$slug")({
 		};
 	},
 	component: RouteComponent,
-	notFoundComponent: () => <NotFoundLayout />,
+	notFoundComponent: () => (
+		<BasicLayout>
+			<NotFound />
+		</BasicLayout>
+	),
 });
 
 function RouteComponent() {

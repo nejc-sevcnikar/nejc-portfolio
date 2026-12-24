@@ -1,21 +1,16 @@
-import classNames from "classnames";
 import { Button } from "@/components/button/Button";
 import { Section } from "@/components/section/Section";
 import { Text } from "@/components/text/Text";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./NotFound.module.scss";
 
-export interface NotFoundProps {
-	className?: string;
-}
-
-export const NotFound = ({ className }: NotFoundProps) => {
+export const NotFound = () => {
 	const { t, locale } = useTranslation();
 
 	return (
 		<Section
 			backgroundColor="bg"
-			className={classNames(classes.root, className)}
+			className={classes.root}
 			styles={{ innerClass: classes.inner }}
 		>
 			<div className={classes.copy}>
