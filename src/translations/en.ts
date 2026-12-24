@@ -329,6 +329,11 @@ export const en = {
 		},
 	},
 	projectNotFound: "Project not found",
+	notFound: {
+		eyebrow: "404",
+		title: "Page not found",
+		lead: "This page does not exist.",
+	},
 };
 
 export type Translations = typeof en;

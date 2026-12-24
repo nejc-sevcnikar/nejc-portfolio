@@ -1,9 +1,9 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
-import { Text } from "@/components/text/Text";
 import ProjectDetail from "@/compositions/projects/project-detail/ProjectDetail";
 import { projects } from "@/data/projects";
-import { useTranslation } from "@/hooks/useTranslation";
 import { BasicLayout } from "@/layouts/basic-layout/BasicLayout";
+import NotFoundLayout from "@/layouts/not-found-layout/NotFoundLayout";
+import { translations } from "@/translations";
 
 export const Route = createFileRoute("/{-$locale}/projects/$slug")({
 	loader: ({ params }) => {
@@ -13,8 +13,25 @@ export const Route = createFileRoute("/{-$locale}/projects/$slug")({
 		}
 		return project;
 	},
+	head: ({ loaderData, params }) => {
+		const locale = params.locale === "sl" ? "sl" : "en";
+		const title = `${loaderData?.name ?? translations[locale].notFound.title} · Nejc Sevčnikar`;
+		const description =
+			loaderData?.summary[locale] ?? translations[locale].notFound.lead;
+
+		return {
+			meta: [
+				{ title },
+				{ name: "description", content: description },
+				{ property: "og:title", content: title },
+				{ property: "og:description", content: description },
+				{ name: "twitter:title", content: title },
+				{ name: "twitter:description", content: description },
+			],
+		};
+	},
 	component: RouteComponent,
-	notFoundComponent: NotFoundComponent,
+	notFoundComponent: () => <NotFoundLayout />,
 });
 
 function RouteComponent() {
@@ -22,16 +39,6 @@ function RouteComponent() {
 	return (
 		<BasicLayout>
 			<ProjectDetail project={project} />
-		</BasicLayout>
-	);
-}
-
-function NotFoundComponent() {
-	const { t } = useTranslation();
-
-	return (
-		<BasicLayout>
-			<Text>{t.projectNotFound}</Text>
 		</BasicLayout>
 	);
 }

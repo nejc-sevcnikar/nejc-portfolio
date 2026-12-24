@@ -2,6 +2,7 @@ import { useParams } from "@tanstack/react-router";
 import { type Locale, translations } from "@/translations";
 
 export const useTranslation = () => {
-	const { locale = "en" } = useParams({ strict: false });
-	return { t: translations[locale as Locale], locale: locale as Locale };
+	const { locale } = useParams({ strict: false });
+	const resolved: Locale = locale === "sl" ? "sl" : "en";
+	return { t: translations[resolved], locale: resolved };
 };
