@@ -12,59 +12,51 @@ export const ProjectMeta = ({ project }: ProjectMetaProps) => {
 
 	return (
 		<div className={classes.root}>
-			{project.role ? (
-				<TitleAndValue
-					title={t.projects.detail.role}
-					titleType="eyebrow"
-					value={project.role[locale]}
-					valueType="ui"
-					gap={8}
-					styles={{
-						titleClass: classes.label,
-						valueClass: classes.value,
-					}}
-				/>
-			) : null}
-			{project.team ? (
-				<TitleAndValue
-					title={t.projects.detail.team}
-					titleType="eyebrow"
-					value={project.team[locale]}
-					valueType="ui"
-					gap={8}
-					styles={{
-						titleClass: classes.label,
-						valueClass: classes.value,
-					}}
-				/>
-			) : null}
-			{project.company ? (
-				<TitleAndValue
-					title={t.projects.detail.company}
-					titleType="eyebrow"
-					value={project.company[locale]}
-					valueType="ui"
-					gap={8}
-					styles={{
-						titleClass: classes.label,
-						valueClass: classes.value,
-					}}
-				/>
-			) : null}
-			{project.stack?.length ? (
-				<TitleAndValue
-					title={t.projects.detail.stack}
-					titleType="eyebrow"
-					value={project.stack.join(" · ")}
-					valueType="ui"
-					gap={8}
-					className={classes.stack}
-					styles={{
-						titleClass: classes.label,
-						valueClass: classes.value,
-					}}
-				/>
-			) : null}
+			<TitleAndValue
+				title={t.projects.detail.role}
+				titleType="eyebrow"
+				value={project.role[locale]}
+				valueType="ui"
+				gap={8}
+				styles={{
+					titleClass: classes.label,
+					valueClass: classes.value,
+				}}
+			/>
+			<TitleAndValue
+				title={t.projects.detail.team}
+				titleType="eyebrow"
+				value={project.team[locale]}
+				valueType="ui"
+				gap={8}
+				styles={{
+					titleClass: classes.label,
+					valueClass: classes.value,
+				}}
+			/>
+			<TitleAndValue
+				title={t.projects.detail.company}
+				titleType="eyebrow"
+				value={project.company[locale]}
+				valueType="ui"
+				gap={8}
+				styles={{
+					titleClass: classes.label,
+					valueClass: classes.value,
+				}}
+			/>
+			<TitleAndValue
+				title={t.projects.detail.stack}
+				titleType="eyebrow"
+				value={project.stack.join(" · ")}
+				valueType="ui"
+				gap={8}
+				className={classes.stack}
+				styles={{
+					titleClass: classes.label,
+					valueClass: classes.value,
+				}}
+			/>
 		</div>
 	);
 };

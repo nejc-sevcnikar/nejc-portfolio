@@ -64,12 +64,10 @@ export const SelectedProjects = () => {
 								key={project.id}
 								image={project.image}
 								title={project.name}
-								description={
-									project.cardDescription?.[locale] ?? project.summary[locale]
-								}
+								description={project.summary[locale]}
 								category={t.categories[project.category]}
 								roleShort={project.roleShort?.[locale]}
-								tags={project.stack ?? []}
+								tags={project.stack}
 								href={`${prefix}/projects/${project.id}`}
 							/>
 						))}
