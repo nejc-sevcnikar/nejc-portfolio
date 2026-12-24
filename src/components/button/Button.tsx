@@ -22,6 +22,8 @@ export interface ButtonProps {
 	children?: ReactNode;
 	className?: string;
 	href?: string;
+	target?: string;
+	rel?: string;
 	onClick?: MouseEventHandler;
 	disabled?: boolean;
 }
@@ -36,6 +38,8 @@ export const Button = ({
 	children,
 	className,
 	href,
+	target,
+	rel,
 	onClick,
 	disabled,
 }: ButtonProps) => {
@@ -44,6 +48,8 @@ export const Button = ({
 	return (
 		<Component
 			href={href}
+			target={target}
+			rel={rel}
 			onClick={onClick}
 			disabled={disabled}
 			type={href ? undefined : "button"}

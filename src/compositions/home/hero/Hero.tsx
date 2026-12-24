@@ -45,6 +45,8 @@ export const Hero = () => {
 							color="dark"
 							size="big"
 							href={locale === "sl" ? cvFiles.sl : cvFiles.en}
+							target="_blank"
+							rel="noopener noreferrer"
 							leadIcon={<DownloadIcon />}
 							text={t.downloadCv}
 							className={classes.button}
@@ -58,6 +60,8 @@ export const Hero = () => {
 										color="dark"
 										size="small"
 										href={item.href}
+										target="_blank"
+										rel="noopener noreferrer"
 										text={item.label}
 										className={classes.cvLink}
 									/>

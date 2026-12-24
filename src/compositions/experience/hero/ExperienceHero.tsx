@@ -34,6 +34,8 @@ export const ExperienceHero = () => {
 				color="dark"
 				size="big"
 				href={locale === "sl" ? cvFiles.sl : cvFiles.en}
+				target="_blank"
+				rel="noopener noreferrer"
 				leadIcon={<DownloadIcon />}
 				text={t.experience.hero.downloadCv}
 				className={classes.downloadButton}
