@@ -1,11 +1,13 @@
 import { useLocation, useNavigate } from "@tanstack/react-router";
 import classNames from "classnames";
 import { type CSSProperties, useEffect, useState } from "react";
+import { cvFiles, cvLinks } from "@/data/cv";
 import { useTranslation } from "@/hooks/useTranslation";
 import { Button } from "../button/Button";
 import { Drawer } from "../drawer/Drawer";
 import { IconBox } from "../icon-box/IconBox";
 import { CloseIcon } from "../icons/CloseIcon";
+import { DownloadIcon } from "../icons/DownloadIcon";
 import { MenuIcon } from "../icons/MenuIcon";
 import { Logo } from "../logo/Logo";
 import { Text } from "../text/Text";
@@ -128,6 +130,32 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 						className={classes.hire}
 						onClick={() => setOpen(false)}
 					/>
+					<Button
+						type="outlined"
+						color="dark"
+						size="big"
+						href={locale === "sl" ? cvFiles.sl : cvFiles.en}
+						leadIcon={<DownloadIcon />}
+						text={t.downloadCv}
+						className={classes.download}
+						onClick={() => setOpen(false)}
+					/>
+					<div className={classes.cvMeta}>
+						<Text type="small">{t.cvPdf} ·</Text>
+						{cvLinks.map((item) => (
+							<span key={item.key} className={classes.cvItem}>
+								<Button
+									type="link"
+									color="dark"
+									size="small"
+									href={item.href}
+									text={item.label}
+									className={classes.cvLink}
+									onClick={() => setOpen(false)}
+								/>
+							</span>
+						))}
+					</div>
 					<div className={classes.meta}>
 						<Text type="small">{email}</Text>
 						<Text type="small">{t.location}</Text>

@@ -51,16 +51,50 @@
       }
 
       .actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
         margin-top: 36px;
 
         @include tablet {
           align-self: stretch;
+          flex-direction: column;
+          align-items: stretch;
           margin-top: 28px;
         }
 
         .button {
           @include tablet {
             width: 100%;
+          }
+        }
+
+        .cvMeta {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          color: var(--color-text-muted);
+
+          @include tablet {
+            justify-content: center;
+          }
+
+          .cvItem {
+            display: inline-flex;
+            align-items: center;
+          }
+
+          .cvItem + .cvItem::before {
+            content: "/";
+            margin-right: 8px;
+            color: var(--color-text-muted);
+          }
+
+          .cvLink {
+            text-decoration: none;
+            color: var(--color-text-muted);
+            font-weight: var(--weight-regular);
           }
         }
       }

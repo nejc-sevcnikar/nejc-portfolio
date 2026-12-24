@@ -5,6 +5,7 @@ import { MailIcon } from "@/components/icons/MailIcon";
 import { PinIcon } from "@/components/icons/PinIcon";
 import { Text } from "@/components/text/Text";
 import { email, linkedInUrl } from "@/data/contact";
+import { cvLinks } from "@/data/cv";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./ContactIntro.module.scss";
 
@@ -34,8 +35,6 @@ const contactRows = [
 		Icon: PinIcon,
 	},
 ] as const;
-
-const cvLocales = ["EN", "SL", "US"] as const;
 
 export const ContactIntro = () => {
 	const { t } = useTranslation();
@@ -70,9 +69,15 @@ export const ContactIntro = () => {
 				<Text type="small" className={classes.cvPrompt}>
 					{t.contact.intro.cvPrompt}
 				</Text>
-				{cvLocales.map((locale) => (
-					<span key={locale} className={classes.cvItem}>
-						<Button type="link" color="dark" size="small" text={locale} />
+				{cvLinks.map((item) => (
+					<span key={item.key} className={classes.cvItem}>
+						<Button
+							type="link"
+							color="dark"
+							size="small"
+							href={item.href}
+							text={item.label}
+						/>
 					</span>
 				))}
 			</div>
