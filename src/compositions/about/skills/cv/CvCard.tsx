@@ -3,6 +3,7 @@ import { Button } from "@/components/button/Button";
 import { DownloadIcon } from "@/components/icons/DownloadIcon";
 import { Text } from "@/components/text/Text";
 import { TitleAndValue } from "@/components/title-and-value/TitleAndValue";
+import { cvFiles } from "@/data/cv";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./CvCard.module.scss";
 
@@ -12,14 +13,22 @@ const cvItems = [
 		type: "solid",
 		color: "primary",
 		variant: "primaryRow",
+		href: cvFiles.en,
 	},
 	{
 		key: "slovenian",
 		type: "outlined",
 		color: "light",
 		variant: "defaultRow",
+		href: cvFiles.sl,
 	},
-	{ key: "us", type: "outlined", color: "light", variant: "defaultRow" },
+	{
+		key: "us",
+		type: "outlined",
+		color: "light",
+		variant: "defaultRow",
+		href: cvFiles.us,
+	},
 ] as const;
 
 export const CvCard = () => {
@@ -45,6 +54,7 @@ export const CvCard = () => {
 						type={item.type}
 						color={item.color}
 						size="big"
+						href={item.href}
 						text={t.about.cv.items[item.key]}
 						trailingIcon={<DownloadIcon />}
 						className={classNames(classes.row, classes[item.variant])}

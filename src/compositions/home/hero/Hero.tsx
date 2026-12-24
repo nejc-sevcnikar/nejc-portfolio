@@ -1,9 +1,11 @@
 import { Button } from "@/components/button/Button";
 import { Chip } from "@/components/chip/Chip";
+import { DownloadIcon } from "@/components/icons/DownloadIcon";
 import { StatusDot } from "@/components/icons/StatusDot";
 import { ProfileImage } from "@/components/profile-image/ProfileImage";
 import { Section } from "@/components/section/Section";
 import { Text } from "@/components/text/Text";
+import { cvFiles, cvLinks } from "@/data/cv";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./Hero.module.scss";
 
@@ -38,6 +40,30 @@ export const Hero = () => {
 							text={t.home.hero.getInTouch}
 							className={classes.button}
 						/>
+						<Button
+							type="outlined"
+							color="dark"
+							size="big"
+							href={locale === "sl" ? cvFiles.sl : cvFiles.en}
+							leadIcon={<DownloadIcon />}
+							text={t.downloadCv}
+							className={classes.button}
+						/>
+						<div className={classes.cvMeta}>
+							<Text type="small">{t.cvPdf} ·</Text>
+							{cvLinks.map((item) => (
+								<span key={item.key} className={classes.cvItem}>
+									<Button
+										type="link"
+										color="dark"
+										size="small"
+										href={item.href}
+										text={item.label}
+										className={classes.cvLink}
+									/>
+								</span>
+							))}
+						</div>
 					</div>
 				</div>
 				<ProfileImage

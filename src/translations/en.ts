@@ -7,6 +7,8 @@ export const en = {
 		contact: "Contact",
 	},
 	hireMe: "Hire me",
+	downloadCv: "Download CV",
+	cvPdf: "PDF",
 	openMenu: "Open menu",
 	closeMenu: "Close menu",
 	language: "Language",

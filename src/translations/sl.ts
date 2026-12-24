@@ -9,6 +9,8 @@ export const sl: Translations = {
 		contact: "Kontakt",
 	},
 	hireMe: "Najemi me",
+	downloadCv: "Prenesi življenjepis",
+	cvPdf: "PDF",
 	openMenu: "Odpri meni",
 	closeMenu: "Zapri meni",
 	language: "Jezik",

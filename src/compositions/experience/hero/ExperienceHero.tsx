@@ -2,11 +2,12 @@ import { Button } from "@/components/button/Button";
 import { DownloadIcon } from "@/components/icons/DownloadIcon";
 import { Section } from "@/components/section/Section";
 import { Text } from "@/components/text/Text";
+import { cvFiles } from "@/data/cv";
 import { useTranslation } from "@/hooks/useTranslation";
 import classes from "./ExperienceHero.module.scss";
 
 export const ExperienceHero = () => {
-	const { t } = useTranslation();
+	const { t, locale } = useTranslation();
 
 	return (
 		<Section
@@ -32,6 +33,7 @@ export const ExperienceHero = () => {
 				type="outlined"
 				color="dark"
 				size="big"
+				href={locale === "sl" ? cvFiles.sl : cvFiles.en}
 				leadIcon={<DownloadIcon />}
 				text={t.experience.hero.downloadCv}
 				className={classes.downloadButton}

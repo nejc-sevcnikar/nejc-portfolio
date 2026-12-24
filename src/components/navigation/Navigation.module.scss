@@ -81,8 +81,33 @@
         justify-content: space-between;
       }
 
-      .hire {
+      .hire,
+      .download {
         width: 100%;
+      }
+
+      .cvMeta {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--color-text-muted);
+
+        .cvItem {
+          display: inline-flex;
+          align-items: center;
+        }
+
+        .cvItem + .cvItem::before {
+          content: "/";
+          margin-right: 8px;
+          color: var(--color-text-muted);
+        }
+
+        .cvLink {
+          text-decoration: none;
+          color: var(--color-text-muted);
+          font-weight: var(--weight-regular);
+        }
       }
 
       .meta {
