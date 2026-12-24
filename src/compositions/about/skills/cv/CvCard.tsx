@@ -55,6 +55,8 @@ export const CvCard = () => {
 						color={item.color}
 						size="big"
 						href={item.href}
+						target="_blank"
+						rel="noopener noreferrer"
 						text={t.about.cv.items[item.key]}
 						trailingIcon={<DownloadIcon />}
 						className={classNames(classes.row, classes[item.variant])}

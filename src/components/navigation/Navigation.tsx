@@ -135,6 +135,8 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 						color="dark"
 						size="big"
 						href={locale === "sl" ? cvFiles.sl : cvFiles.en}
+						target="_blank"
+						rel="noopener noreferrer"
 						leadIcon={<DownloadIcon />}
 						text={t.downloadCv}
 						className={classes.download}
@@ -149,6 +151,8 @@ export const Navigation = ({ className, styles }: NavigationProps) => {
 									color="dark"
 									size="small"
 									href={item.href}
+									target="_blank"
+									rel="noopener noreferrer"
 									text={item.label}
 									className={classes.cvLink}
 									onClick={() => setOpen(false)}

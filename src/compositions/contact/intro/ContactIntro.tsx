@@ -76,6 +76,8 @@ export const ContactIntro = () => {
 							color="dark"
 							size="small"
 							href={item.href}
+							target="_blank"
+							rel="noopener noreferrer"
 							text={item.label}
 						/>
 					</span>
