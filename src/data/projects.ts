@@ -50,7 +50,7 @@ const equaleyes: LocalizedText = {
 	sl: "Equaleyes Solutions",
 };
 
-const projectImage = "https://picsum.photos/seed/project/768/400";
+// const projectImage = "https://picsum.photos/seed/project/768/400";
 
 export const projects: Project[] = [
 	{
@@ -686,70 +686,70 @@ export const projects: Project[] = [
 				},
 			},
 		],
-		cardImage: projectImage,
-		image: projectImage,
+		cardImage: "/projects/e-cash-card.webp",
+		image: "/projects/e-cash-detail.webp",
 	},
-	{
-		id: "red-pill",
-		name: "Red Pill",
-		company: equaleyes,
-		category: "Edtech",
-		role: {
-			en: "Frontend developer",
-			sl: "Frontend razvijalec",
-		},
-		team: {
-			en: "2 frontend developers",
-			sl: "2 frontend razvijalca",
-		},
-		stack: ["Angular", "TypeScript"],
-		summary: {
-			en: "An educational platform enabling colleges to organise student competitions, events and points-based reward programmes.",
-			sl: "Izobraževalna platforma, s katero fakultete organizirajo študentska tekmovanja, dogodke in programe nagrajevanja s točkami.",
-		},
-		overviewTitle: {
-			en: "Student competitions, events and points-based rewards",
-			sl: "Študentska tekmovanja, dogodki in nagrade s točkami",
-		},
-		overview: {
-			en: "Red Pill is an educational platform helping colleges organise student competitions, events and reward programmes while recognising participation and achievements through a points-based system.\n\nSharing frontend development roughly equally with another developer, I worked across application interfaces and core platform functionality in Angular and TypeScript.",
-			sl: "Red Pill je izobraževalna platforma, ki fakultetam pomaga organizirati študentska tekmovanja, dogodke in programe nagrajevanja ter prepoznava sodelovanje in dosežke s točkovnim sistemom.\n\nFrontend razvoj sem si približno enakomerno delil z drugim razvijalcem in delal na vmesnikih aplikacije ter osrednjih funkcionalnostih platforme v Angular in TypeScript.",
-		},
-		contributions: [
-			{
-				title: {
-					en: "Platform interfaces",
-					sl: "Vmesniki platforme",
-				},
-				text: {
-					en: "Developed frontend views and functionality for college events, student competitions and achievement tracking.",
-					sl: "Razvil sem frontend poglede in funkcionalnosti za fakultetne dogodke, študentska tekmovanja in spremljanje dosežkov.",
-				},
-			},
-			{
-				title: {
-					en: "Reward & points flows",
-					sl: "Poteki nagrad in točk",
-				},
-				text: {
-					en: "Contributed to user interfaces supporting participation tracking and points-based student recognition.",
-					sl: "Prispeval sem k uporabniškim vmesnikom za spremljanje sodelovanja in prepoznavanje študentov s točkami.",
-				},
-			},
-			{
-				title: {
-					en: "Collaborative delivery",
-					sl: "Skupna izvedba",
-				},
-				text: {
-					en: "Shared frontend development roughly 50/50 with another frontend developer.",
-					sl: "Frontend razvoj sem si približno 50/50 delil z drugim frontend razvijalcem.",
-				},
-			},
-		],
-		cardImage: projectImage,
-		image: projectImage,
-	},
+	// {
+	// 	id: "red-pill",
+	// 	name: "Red Pill",
+	// 	company: equaleyes,
+	// 	category: "Edtech",
+	// 	role: {
+	// 		en: "Frontend developer",
+	// 		sl: "Frontend razvijalec",
+	// 	},
+	// 	team: {
+	// 		en: "2 frontend developers",
+	// 		sl: "2 frontend razvijalca",
+	// 	},
+	// 	stack: ["Angular", "TypeScript"],
+	// 	summary: {
+	// 		en: "An educational platform enabling colleges to organise student competitions, events and points-based reward programmes.",
+	// 		sl: "Izobraževalna platforma, s katero fakultete organizirajo študentska tekmovanja, dogodke in programe nagrajevanja s točkami.",
+	// 	},
+	// 	overviewTitle: {
+	// 		en: "Student competitions, events and points-based rewards",
+	// 		sl: "Študentska tekmovanja, dogodki in nagrade s točkami",
+	// 	},
+	// 	overview: {
+	// 		en: "Red Pill is an educational platform helping colleges organise student competitions, events and reward programmes while recognising participation and achievements through a points-based system.\n\nSharing frontend development roughly equally with another developer, I worked across application interfaces and core platform functionality in Angular and TypeScript.",
+	// 		sl: "Red Pill je izobraževalna platforma, ki fakultetam pomaga organizirati študentska tekmovanja, dogodke in programe nagrajevanja ter prepoznava sodelovanje in dosežke s točkovnim sistemom.\n\nFrontend razvoj sem si približno enakomerno delil z drugim razvijalcem in delal na vmesnikih aplikacije ter osrednjih funkcionalnostih platforme v Angular in TypeScript.",
+	// 	},
+	// 	contributions: [
+	// 		{
+	// 			title: {
+	// 				en: "Platform interfaces",
+	// 				sl: "Vmesniki platforme",
+	// 			},
+	// 			text: {
+	// 				en: "Developed frontend views and functionality for college events, student competitions and achievement tracking.",
+	// 				sl: "Razvil sem frontend poglede in funkcionalnosti za fakultetne dogodke, študentska tekmovanja in spremljanje dosežkov.",
+	// 			},
+	// 		},
+	// 		{
+	// 			title: {
+	// 				en: "Reward & points flows",
+	// 				sl: "Poteki nagrad in točk",
+	// 			},
+	// 			text: {
+	// 				en: "Contributed to user interfaces supporting participation tracking and points-based student recognition.",
+	// 				sl: "Prispeval sem k uporabniškim vmesnikom za spremljanje sodelovanja in prepoznavanje študentov s točkami.",
+	// 			},
+	// 		},
+	// 		{
+	// 			title: {
+	// 				en: "Collaborative delivery",
+	// 				sl: "Skupna izvedba",
+	// 			},
+	// 			text: {
+	// 				en: "Shared frontend development roughly 50/50 with another frontend developer.",
+	// 				sl: "Frontend razvoj sem si približno 50/50 delil z drugim frontend razvijalcem.",
+	// 			},
+	// 		},
+	// 	],
+	// 	cardImage: projectImage,
+	// 	image: projectImage,
+	// },
 	{
 		id: "blare",
 		name: "Blare",
