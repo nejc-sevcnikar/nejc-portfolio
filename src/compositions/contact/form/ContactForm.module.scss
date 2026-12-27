@@ -13,6 +13,14 @@
     padding: 24px 20px;
   }
 
+  .honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
   .title {
     color: var(--color-text);
   }
@@ -21,7 +29,10 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
-    margin-top: 28px;
+    margin: 28px 0 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
 
     @include mobile {
       grid-template-columns: 1fr;
@@ -31,6 +42,18 @@
     .fullWidth {
       grid-column: 1 / -1;
     }
+  }
+
+  .feedback {
+    margin-top: 16px;
+  }
+
+  .success {
+    color: var(--color-olive);
+  }
+
+  .error {
+    color: var(--color-red);
   }
 
   .footer {
