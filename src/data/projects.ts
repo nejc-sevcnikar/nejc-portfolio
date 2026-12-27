@@ -43,6 +43,7 @@ export interface Project {
 	apps?: LocalizedText[];
 	cardImage: string;
 	image: string;
+	isMobile?: boolean;
 }
 
 const equaleyes: LocalizedText = {
@@ -688,6 +689,7 @@ export const projects: Project[] = [
 		],
 		cardImage: "/projects/e-cash-card.webp",
 		image: "/projects/e-cash-detail.webp",
+		isMobile: true,
 	},
 	// {
 	// 	id: "red-pill",
