@@ -1,3 +1,4 @@
+import classNames from "classnames";
 import { Button } from "@/components/button/Button";
 import { ArrowLeftIcon } from "@/components/icons/ArrowLeftIcon";
 import { Section } from "@/components/section/Section";
@@ -42,7 +43,12 @@ export const ProjectHero = ({ project }: ProjectHeroProps) => {
 				</Text>
 			</div>
 			<ProjectMeta project={project} />
-			<div className={classes.screenshot}>
+			<div
+				className={classNames(
+					classes.screenshot,
+					project.isMobile && classes.mobileScreenshot,
+				)}
+			>
 				<img src={project.image} alt={project.name} className={classes.image} />
 			</div>
 		</Section>
