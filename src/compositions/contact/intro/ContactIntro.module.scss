@@ -63,5 +63,12 @@
       margin-right: 8px;
       color: var(--color-text-muted);
     }
+
+    .cvLink {
+      &:hover,
+      &:focus-visible {
+        color: var(--color-terracotta-strong);
+      }
+    }
   }
 }

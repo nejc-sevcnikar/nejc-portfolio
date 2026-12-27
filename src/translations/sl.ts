@@ -254,6 +254,8 @@ export const sl: Translations = {
 			overview: "Pregled",
 			contributionsEyebrow: "Kaj sem naredil",
 			contributionsTitle: "Moj prispevek",
+			previous: "Prejšnji projekt",
+			next: "Naslednji projekt",
 		},
 	},
 	contact: {
