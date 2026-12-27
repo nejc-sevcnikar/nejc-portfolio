@@ -282,6 +282,9 @@ export const en = {
 			messagePlaceholder: "Tell me about the role and your team...",
 			note: "I usually reply within two working days.",
 			submit: "Send message",
+			sending: "Sending...",
+			success: "Thanks, your message has been sent.",
+			error: "Something went wrong. Please try again.",
 		},
 	},
 	home: {

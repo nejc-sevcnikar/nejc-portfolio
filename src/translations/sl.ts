@@ -285,6 +285,9 @@ export const sl: Translations = {
 			messagePlaceholder: "Povejte mi o vlogi in vaši ekipi...",
 			note: "Običajno odgovorim v dveh delovnih dneh.",
 			submit: "Pošljite sporočilo",
+			sending: "Pošiljanje...",
+			success: "Hvala, vaše sporočilo je bilo poslano.",
+			error: "Nekaj je šlo narobe. Poskusite znova.",
 		},
 	},
 	home: {
