@@ -95,6 +95,11 @@
             text-decoration: none;
             color: var(--color-text-muted);
             font-weight: var(--weight-regular);
+
+            &:hover,
+            &:focus-visible {
+              color: var(--color-terracotta-strong);
+            }
           }
         }
       }

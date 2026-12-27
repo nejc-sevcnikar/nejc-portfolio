@@ -251,6 +251,8 @@ export const en = {
 			overview: "Overview",
 			contributionsEyebrow: "What I did",
 			contributionsTitle: "My contribution",
+			previous: "Previous project",
+			next: "Next project",
 		},
 	},
 	contact: {

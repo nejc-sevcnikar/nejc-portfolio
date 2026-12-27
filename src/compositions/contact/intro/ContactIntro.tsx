@@ -79,6 +79,7 @@ export const ContactIntro = () => {
 							target="_blank"
 							rel="noopener noreferrer"
 							text={item.label}
+							className={classes.cvLink}
 						/>
 					</span>
 				))}

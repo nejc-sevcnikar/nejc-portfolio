@@ -1,0 +1,72 @@
+@use "@/styles/breakpoints" as *;
+
+.root {
+  padding-block: 0;
+
+  .inner {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 24px;
+    padding-block: 88px;
+
+    @include mobile {
+      flex-direction: column;
+      gap: 16px;
+      padding-block: 56px;
+    }
+
+    .previous,
+    .next {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 16px;
+      max-width: 48%;
+      text-decoration: none;
+      color: var(--color-text);
+
+      @include mobile {
+        max-width: 100%;
+      }
+
+      .icon {
+        flex-shrink: 0;
+        color: var(--color-text-muted);
+      }
+
+      .label {
+        color: var(--color-text-muted);
+      }
+
+      .title {
+        color: var(--color-text);
+      }
+
+      &:hover,
+      &:focus-visible {
+        .icon,
+        .title {
+          color: var(--color-terracotta-strong);
+        }
+      }
+    }
+
+    .next {
+      justify-content: flex-end;
+      margin-left: auto;
+      text-align: right;
+
+      @include mobile {
+        width: 100%;
+        margin-left: 0;
+      }
+    }
+
+    .previous {
+      @include mobile {
+        width: 100%;
+      }
+    }
+  }
+}
